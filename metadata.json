@@ -1,0 +1,8 @@
+{
+  "name": "Daily Vibe",
+  "description": "Dashboard pessoal diário: um lugar do mundo, um verbete e uma música da sua playlist, estáveis durante o dia (America/Sao_Paulo).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

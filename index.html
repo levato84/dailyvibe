@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daily Vibe — seu dia em três descobertas</title>
+<meta name="description" content="Dashboard pessoal diário: um lugar do mundo, um verbete e uma música da sua playlist, estáveis durante o dia (America/Sao_Paulo).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%23111'/%3E%3Ccircle cx='50' cy='50' r='16' fill='%23fff'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#111111">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Daily Vibe">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-dot" aria-hidden="true"></span> Daily&nbsp;Vibe</div>
+  <p class="topbar-note">Um lugar, um verbete e uma música — os mesmos o dia todo.</p>
+  <button id="open-saved" class="btn btn-ghost" type="button" aria-haspopup="true">♥ Salvos</button>
+  <button id="open-settings" class="btn btn-ghost" type="button" aria-haspopup="true">Configurações</button>
+</header>
+
+<main class="grid" id="dashboard">
+  <section class="card date-card" aria-label="Data de hoje">
+    <p class="eyebrow">Hoje · America/Sao_Paulo</p>
+    <h1 id="today-date">Carregando a data…</h1>
+    <p class="date-sub" id="today-sub">A combinação abaixo fica estável até a meia-noite local.</p>
+    <ul class="date-chips">
+      <li>Lugar do dia</li><li>Verbete</li><li>Música do dia</li>
+    </ul>
+  </section>
+
+  <section class="card place-card" aria-labelledby="place-title">
+    <div class="card-head">
+      <p class="eyebrow">Lugar do dia</p>
+      <p class="coords" id="place-coords"></p>
+      <button id="save-place" class="btn-heart" type="button" aria-pressed="false" aria-label="Salvar lugar do dia" title="Salvar lugar" hidden><span aria-hidden="true">♡</span></button>
+    </div>
+    <figure class="place-photo">
+      <img id="place-img" alt="" referrerpolicy="no-referrer">
+      <div class="photo-fallback" id="place-photo-fallback" hidden>
+        <strong>A fotografia não carregou.</strong>
+        <span>Veja a imagem direto na fonte creditada abaixo — o lugar do dia continua sendo este.</span>
+      </div>
+      <figcaption class="photo-credit" id="place-credit"></figcaption>
+    </figure>
+    <div class="place-body">
+      <div class="place-text">
+        <h2 id="place-title">Carregando destino…</h2>
+        <p class="place-country" id="place-country"></p>
+        <p id="place-context"></p>
+        <p class="source-line" id="place-source"></p>
+      </div>
+      <div class="globe-wrap">
+        <div class="globe-stage" id="globe-stage" role="img" aria-label="Globo 3D com pin no lugar do dia. Arraste para girar.">
+          <canvas id="globe-canvas"></canvas>
+          <p class="globe-fallback" id="globe-fallback" hidden></p>
+        </div>
+        <div class="globe-controls">
+          <button id="globe-refly" class="btn btn-small" type="button">Voltar ao pin</button>
+          <button id="globe-rotate" class="btn btn-small" type="button" aria-pressed="true">Pausar rotação</button>
+        </div>
+        <p class="globe-note">Arraste o globo para explorar. Texturas NASA (domínio público) via Wikimedia/Three.js.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card entry-card" aria-labelledby="entry-title">
+    <div class="card-head">
+      <p class="eyebrow">Verbete do dia</p>
+      <p class="card-tag">The Dictionary of Obscure Sorrows</p>
+      <button id="save-entry" class="btn-heart" type="button" aria-pressed="false" aria-label="Salvar verbete do dia" title="Salvar verbete" hidden><span aria-hidden="true">♡</span></button>
+    </div>
+    <div id="entry-content">
+      <h2 id="entry-title">Nenhum verbete importado ainda</h2>
+      <p id="entry-text">Este dashboard não publica o texto integral do livro. Importe o seu PDF (ou um JSON/CSV/TXT seu) nas Configurações: a leitura acontece só neste navegador e os verbetes ficam guardados localmente, sem sincronizar entre aparelhos.</p>
+      <p class="entry-note" id="entry-note"></p>
+      <p class="source-line">
+        <a href="https://www.thedictionaryofobscuresorrows.com/tags" target="_blank" rel="noopener">Explorar verbetes no site de tributo (independente, não oficial)</a>
+      </p>
+      <button class="btn btn-dark" type="button" data-open-settings>Importar meus verbetes</button>
+    </div>
+  </section>
+
+  <section class="card music-card" aria-labelledby="music-title">
+    <div class="card-head">
+      <p class="eyebrow">Música do dia</p>
+      <p class="card-tag">Spotify</p>
+    </div>
+    <div id="music-content">
+      <h2 id="music-title">Spotify não conectado</h2>
+      <p id="music-text">Conecte sua conta nas Configurações (é preciso cadastrar um Client ID seu no Spotify for Developers depois da publicação). Sem conexão, nenhuma faixa é inventada aqui.</p>
+      <div class="player" id="player" hidden>
+        <img id="track-cover" alt="" width="64" height="64">
+        <div class="player-meta">
+          <strong id="track-name"></strong>
+          <span id="track-artists"></span>
+          <span class="player-state" id="player-state"></span>
+        </div>
+        <div class="player-controls">
+          <button id="btn-prev" class="btn btn-round" type="button" aria-label="Faixa anterior">⏮</button>
+          <button id="btn-play" class="btn btn-round btn-dark" type="button" aria-label="Tocar ou pausar">▶</button>
+          <button id="btn-next" class="btn btn-round" type="button" aria-label="Próxima faixa">⏭</button>
+        </div>
+      </div>
+      <div class="music-actions">
+        <button class="btn btn-dark" type="button" data-open-settings id="music-connect-btn">Configurar Spotify</button>
+        <a class="btn btn-ghost" id="continue-spotify" href="https://open.spotify.com/playlist/2Jxc41vma6oYIOfopNAOWo" target="_blank" rel="noopener">Continuar no Spotify</a>
+      </div>
+      <p class="music-note" id="music-note">Ao tocar pelo player, a reprodução começa na faixa do dia dentro do contexto da playlist, para seguir na sequência dela. Isso só poderá ser confirmado com a sua conta após a publicação e o cadastro da redirect URI.</p>
+    </div>
+  </section>
+
+  <footer class="card foot-card">
+    <p><strong>Privacidade:</strong> sem backend, sem analytics, sem login do dashboard. Configurações, tokens do Spotify e verbetes importados ficam só neste navegador — e podem ser apagados nas Configurações.</p>
+    <p class="foot-dim">Daily Vibe · projeto pessoal exportável · fotos dos lugares via Wikimedia Commons, com crédito e licença em cada cartão.</p>
+  </footer>
+</main>
+
+<div class="settings-backdrop" id="saved-backdrop" hidden>
+  <section class="settings saved-panel" role="dialog" aria-modal="true" aria-labelledby="saved-title">
+    <div class="settings-head">
+      <h2 id="saved-title">♥ Salvos</h2>
+      <button id="close-saved" class="btn btn-ghost" type="button">Fechar</button>
+    </div>
+    <p class="dim">Lugares e verbetes que você salvou com o coração, guardados só neste navegador (sem sincronização). Toque no coração de novo, aqui ou no cartão do dia, para remover.</p>
+    <div class="saved-tabs" role="tablist" aria-label="Listas de salvos">
+      <button class="btn btn-ghost saved-tab" type="button" role="tab" data-saved-tab="places" aria-selected="true">Lugares salvos</button>
+      <button class="btn btn-ghost saved-tab" type="button" role="tab" data-saved-tab="entries" aria-selected="false">Verbetes salvos</button>
+      <button class="btn btn-ghost saved-tab" type="button" role="tab" data-saved-tab="summary" aria-selected="false">Resumo</button>
+    </div>
+    <div id="saved-places" class="saved-list" role="tabpanel" aria-label="Lugares salvos"></div>
+    <div id="saved-entries" class="saved-list" role="tabpanel" aria-label="Verbetes salvos" hidden></div>
+    <div id="saved-summary" role="tabpanel" aria-label="Resumo dos salvos" hidden>
+      <div class="summary-controls">
+        <div class="saved-tabs" role="group" aria-label="Período do resumo">
+          <button class="btn btn-ghost saved-tab" type="button" data-summary-period="month" aria-pressed="true">Mensal</button>
+          <button class="btn btn-ghost saved-tab" type="button" data-summary-period="year" aria-pressed="false">Anual</button>
+        </div>
+        <div class="summary-nav">
+          <button class="btn btn-ghost btn-small" id="summary-prev" type="button" aria-label="Período anterior">←</button>
+          <strong id="summary-label">—</strong>
+          <button class="btn btn-ghost btn-small" id="summary-next" type="button" aria-label="Próximo período">→</button>
+        </div>
+      </div>
+      <div id="summary-body"></div>
+    </div>
+  </section>
+</div>
+
+<div class="settings-backdrop" id="settings-backdrop" hidden>
+  <section class="settings" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+    <div class="settings-head">
+      <h2 id="settings-title">Configurações e importação</h2>
+      <button id="close-settings" class="btn btn-ghost" type="button">Fechar</button>
+    </div>
+
+    <div class="settings-block">
+      <h3>Verbetes (uso pessoal e local)</h3>
+      <p>Importe o PDF do livro que é seu, ou um arquivo JSON/CSV/TXT com os seus verbetes. A importação do PDF acontece no navegador (pdf.js via CDN; sem internet ela não funciona) e mostra uma prévia com a contagem antes de salvar. Nada é enviado para servidor algum.</p>
+      <p class="status" id="entries-status">Verificando verbetes guardados…</p>
+      <div class="row">
+        <label class="btn btn-dark file-btn">Importar PDF / JSON / CSV / TXT
+          <input type="file" id="entries-file" accept=".pdf,.json,.csv,.txt,application/pdf,application/json,text/csv,text/plain" hidden>
+        </label>
+        <button class="btn btn-ghost" id="entries-export" type="button">Exportar verbetes (JSON)</button>
+        <button class="btn btn-danger" id="entries-delete" type="button">Apagar verbetes locais</button>
+      </div>
+      <div id="import-preview" hidden>
+        <p class="status" id="import-preview-text"></p>
+        <div id="import-preview-entries"></div>
+        <div class="row">
+          <button class="btn btn-dark" id="import-confirm" type="button">Salvar verbetes importados</button>
+          <button class="btn btn-ghost" id="import-cancel" type="button">Descartar prévia</button>
+        </div>
+      </div>
+      <details>
+        <summary>Formato esperado do JSON/CSV/TXT</summary>
+        <p>JSON: lista de objetos <code>{"term": "…", "partOfSpeech": "n.", "definition": "…", "note": "…"}</code> (aceita também <code>termo/classe/definicao/nota</code>). CSV: colunas com esses cabeçalhos. TXT: blocos separados por uma linha <code>---</code>, primeira linha <code>termo | classe</code>, depois a definição e, se houver, uma linha começando com <code>nota:</code>.</p>
+      </details>
+    </div>
+
+    <div class="settings-block">
+      <h3>Spotify</h3>
+      <p>Use um app seu no Spotify for Developers (fluxo Authorization Code com PKCE, sem Client Secret no navegador). Depois de publicar o Daily Vibe, cadastre exatamente esta redirect URI no seu app:</p>
+      <p class="mono" id="redirect-uri">—</p>
+      <label class="field">Client ID do seu app Spotify
+        <input type="text" id="spotify-client-id" autocomplete="off" spellcheck="false" placeholder="Cole o Client ID (não é senha)">
+      </label>
+      <label class="field">Playlist fonte da música do dia
+        <select id="spotify-playlist"></select>
+      </label>
+      <label class="field">Ou ID/URL de outra playlist sua
+        <input type="text" id="spotify-playlist-custom" autocomplete="off" spellcheck="false" placeholder="Ex.: 2Jxc41vma6oYIOfopNAOWo">
+      </label>
+      <p class="status" id="spotify-status">Spotify não conectado.</p>
+      <div class="row">
+        <button class="btn btn-dark" id="spotify-connect" type="button">Conectar Spotify</button>
+        <button class="btn btn-ghost" id="spotify-disconnect" type="button">Desconectar e apagar tokens</button>
+      </div>
+      <p class="dim">Permissões pedidas: ler suas playlists, reproduzir no navegador e controlar a reprodução. Tokens ficam no armazenamento local deste navegador; desconectar apaga os tokens daqui (não revoga o acesso na sua conta Spotify — isso é feito nas configurações da conta).</p>
+    </div>
+
+    <div class="settings-block">
+      <h3>Salvos (coração)</h3>
+      <p>Lugares e verbetes salvos ficam só neste navegador, com a data em que foram salvos. A exportação leva só os identificadores e as datas — nenhum texto do livro.</p>
+      <p class="status" id="favorites-status">Verificando salvos…</p>
+      <div class="row">
+        <button class="btn btn-ghost" id="favorites-export" type="button">Exportar salvos (JSON)</button>
+        <button class="btn btn-danger" id="favorites-delete" type="button">Apagar salvos</button>
+      </div>
+    </div>
+
+    <div class="settings-block danger-zone">
+      <h3>Apagar tudo deste navegador</h3>
+      <p>Remove verbetes importados, salvos, configurações e tokens do Spotify guardados localmente. Não apaga nada na sua conta Spotify nem em outros aparelhos (não há sincronização).</p>
+      <button class="btn btn-danger" id="wipe-all" type="button">Apagar todos os dados locais</button>
+      <p class="status" id="wipe-status"></p>
+    </div>
+  </section>
+</div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
