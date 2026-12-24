@@ -3,7 +3,8 @@
 // nada aqui guarda "o trio de hoje", então o cache nunca serve o dia
 // errado como se fosse hoje. places.json é network-first: online,
 // sempre a versão atual; offline, a última versão baixada.
-const CACHE = 'daily-vibe-shell-v2';
+const CACHE = 'daily-vibe-shell-v6';
+const FONT_CACHE = 'daily-vibe-fonts-v1';
 const SHELL = [
   './',
   'index.html',
@@ -32,7 +33,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== FONT_CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -41,6 +42,26 @@ self.addEventListener('fetch', (event) => {
   const { request } = event;
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
+  // Fontes do Google (Bebas Neue + Montserrat): cache-first em cache
+  // próprio, para o offline manter a tipografia; sem cache e sem rede,
+  // o CSS cai nos fallbacks do sistema.
+  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
+    event.respondWith(
+      caches.match(request).then((cached) => {
+        const network = fetch(request)
+          .then((response) => {
+            if (response.ok || response.type === 'opaque') {
+              const copy = response.clone();
+              event.waitUntil(caches.open(FONT_CACHE).then((cache) => cache.put(request, copy)));
+            }
+            return response;
+          })
+          .catch(() => cached);
+        return cached || network;
+      })
+    );
+    return;
+  }
   // Fotos, texturas, Spotify e demais origens externas: direto da rede,
   // sem cache — conteúdo do dia nunca fica preso numa cópia antiga.
   if (url.origin !== self.location.origin) return;
@@ -53,8 +74,8 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Dados dos lugares: network-first com fallback para a última cópia.
-  if (url.pathname.endsWith('/data/places.json')) {
+  // Dados (lugares e lista pública de faixas): network-first com fallback.
+  if (url.pathname.endsWith('/data/places.json') || url.pathname.endsWith('/data/tracks-public.json') || url.pathname.endsWith('/data/quotes-public.json') || url.pathname.endsWith('/data/track-context.json')) {
     event.respondWith(
       fetch(request)
         .then((response) => {

@@ -1,0 +1,2666 @@
+{
+ "version": 1,
+ "note": "Citações de domínio público verificadas (Wikiquote/Project Gutenberg — Bartlett, Familiar Quotations, 9ª ed.). Seleção determinística: salt quote, janela 30. Não reordenar sem aceitar que a quote do dia muda.",
+ "quotes": [
+  {
+   "text": "The course of true love never did run smooth.",
+   "author": "William Shakespeare",
+   "work": "A Midsummer Night's Dream",
+   "sourceUrl": "https://en.wikiquote.org/wiki/William_Shakespeare",
+   "language": "en"
+  },
+  {
+   "text": "There is nothing either good or bad, but thinking makes it so.",
+   "author": "William Shakespeare",
+   "work": "Hamlet",
+   "sourceUrl": "https://en.wikiquote.org/wiki/William_Shakespeare",
+   "language": "en"
+  },
+  {
+   "text": "If music be the food of love, play on.",
+   "author": "William Shakespeare",
+   "work": "Twelfth Night",
+   "sourceUrl": "https://en.wikiquote.org/wiki/William_Shakespeare",
+   "language": "en"
+  },
+  {
+   "text": "Some are born great, some achieve greatness, and some have greatness thrust upon 'em.",
+   "author": "William Shakespeare",
+   "work": "Twelfth Night",
+   "sourceUrl": "https://en.wikiquote.org/wiki/William_Shakespeare",
+   "language": "en"
+  },
+  {
+   "text": "It is a truth universally acknowledged that a single man in possession of a good fortune must be in want of a wife.",
+   "author": "Jane Austen",
+   "work": "Pride and Prejudice",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Jane_Austen",
+   "language": "en"
+  },
+  {
+   "text": "One half of the world cannot understand the pleasures of the other.",
+   "author": "Jane Austen",
+   "work": "Emma",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Jane_Austen",
+   "language": "en"
+  },
+  {
+   "text": "There is nothing I would not do for those who are really my friends. I have no notion of loving people by halves, it is not my nature.",
+   "author": "Jane Austen",
+   "work": "Northanger Abbey",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Jane_Austen",
+   "language": "en"
+  },
+  {
+   "text": "If you tell the truth you don't have to remember anything.",
+   "author": "Mark Twain",
+   "work": "Notebook entry, January or February 1894",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Mark_Twain",
+   "language": "en"
+  },
+  {
+   "text": "Always do right. This will gratify some people, and astonish the rest.",
+   "author": "Mark Twain",
+   "work": "Address to the Young People's Society, Greenpoint Presbyterian Church (1901)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Mark_Twain",
+   "language": "en"
+  },
+  {
+   "text": "The difference between the almost right word and the right word is really a large matter—'tis the difference between the lightning-bug and the lightning.",
+   "author": "Mark Twain",
+   "work": "Letter to George Bainton (1888)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Mark_Twain",
+   "language": "en"
+  },
+  {
+   "text": "Clothes make the man. Naked people have little or no influence on society.",
+   "author": "Mark Twain",
+   "work": "More Maxims of Mark (1927)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Mark_Twain",
+   "language": "en"
+  },
+  {
+   "text": "Life imitates art far more than art imitates Life.",
+   "author": "Oscar Wilde",
+   "work": "The Decay of Lying",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Oscar_Wilde",
+   "language": "en"
+  },
+  {
+   "text": "Consistency is the last refuge of the unimaginative.",
+   "author": "Oscar Wilde",
+   "work": "The Relation of Dress to Art",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Oscar_Wilde",
+   "language": "en"
+  },
+  {
+   "text": "A poet can survive everything but a misprint.",
+   "author": "Oscar Wilde",
+   "work": "The Children of the Poets",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Oscar_Wilde",
+   "language": "en"
+  },
+  {
+   "text": "We are all in the gutter, but some of us are looking at the stars.",
+   "author": "Oscar Wilde",
+   "work": "Lady Windermere's Fan",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Oscar_Wilde",
+   "language": "en"
+  },
+  {
+   "text": "The mass of men lead lives of quiet desperation.",
+   "author": "Henry David Thoreau",
+   "work": "Walden",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Henry_David_Thoreau",
+   "language": "en"
+  },
+  {
+   "text": "An early-morning walk is a blessing for the whole day.",
+   "author": "Henry David Thoreau",
+   "work": "Journal (1840)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Henry_David_Thoreau",
+   "language": "en"
+  },
+  {
+   "text": "Hope is the thing with feathers that perches in the soul.",
+   "author": "Emily Dickinson",
+   "work": "'Hope' is the thing with feathers (poem 314)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Emily_Dickinson",
+   "language": "en"
+  },
+  {
+   "text": "If I can stop one heart from breaking, I shall not live in vain.",
+   "author": "Emily Dickinson",
+   "work": "If I can stop one heart from breaking (poem 919)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Emily_Dickinson",
+   "language": "en"
+  },
+  {
+   "text": "Tell all the truth but tell it slant.",
+   "author": "Emily Dickinson",
+   "work": "Tell all the truth but tell it slant (poem 1129)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Emily_Dickinson",
+   "language": "en"
+  },
+  {
+   "text": "Have a heart that never hardens, and a temper that never tires, and a touch that never hurts.",
+   "author": "Charles Dickens",
+   "work": "Our Mutual Friend",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Charles_Dickens",
+   "language": "en"
+  },
+  {
+   "text": "I would prefer not to.",
+   "author": "Herman Melville",
+   "work": "Bartleby, the Scrivener",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Herman_Melville",
+   "language": "en"
+  },
+  {
+   "text": "Once upon a midnight dreary, while I pondered, weak and weary.",
+   "author": "Edgar Allan Poe",
+   "work": "The Raven",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Edgar_Allan_Poe",
+   "language": "en"
+  },
+  {
+   "text": "I am no bird; and no net ensnares me: I am a free human being with an independent will.",
+   "author": "Charlotte Brontë",
+   "work": "Jane Eyre",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Charlotte_Bront%C3%AB",
+   "language": "en"
+  },
+  {
+   "text": "Life appears to me too short to be spent in nursing animosity or registering wrongs.",
+   "author": "Charlotte Brontë",
+   "work": "Jane Eyre",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Charlotte_Bront%C3%AB",
+   "language": "en"
+  },
+  {
+   "text": "I would always rather be happy than dignified.",
+   "author": "Charlotte Brontë",
+   "work": "Jane Eyre",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Charlotte_Bront%C3%AB",
+   "language": "en"
+  },
+  {
+   "text": "What do we live for, if it is not to make life less difficult for each other?",
+   "author": "George Eliot",
+   "work": "Middlemarch",
+   "sourceUrl": "https://en.wikiquote.org/wiki/George_Eliot",
+   "language": "en"
+  },
+  {
+   "text": "Our deeds determine us, as much as we determine our deeds.",
+   "author": "George Eliot",
+   "work": "Adam Bede",
+   "sourceUrl": "https://en.wikiquote.org/wiki/George_Eliot",
+   "language": "en"
+  },
+  {
+   "text": "Beauty is truth, truth beauty,—that is all ye know on earth, and all ye need to know.",
+   "author": "John Keats",
+   "work": "Ode on a Grecian Urn",
+   "sourceUrl": "https://en.wikiquote.org/wiki/John_Keats",
+   "language": "en"
+  },
+  {
+   "text": "If Winter comes, can Spring be far behind?",
+   "author": "Percy Bysshe Shelley",
+   "work": "Ode to the West Wind",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Percy_Bysshe_Shelley",
+   "language": "en"
+  },
+  {
+   "text": "Poets are the unacknowledged legislators of the world.",
+   "author": "Percy Bysshe Shelley",
+   "work": "A Defence of Poetry",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Percy_Bysshe_Shelley",
+   "language": "en"
+  },
+  {
+   "text": "Music, when soft voices die, vibrates in the memory.",
+   "author": "Percy Bysshe Shelley",
+   "work": "Music, When Soft Voices Die",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Percy_Bysshe_Shelley",
+   "language": "en"
+  },
+  {
+   "text": "To see a World in a Grain of Sand and a Heaven in a Wild Flower.",
+   "author": "William Blake",
+   "work": "Auguries of Innocence",
+   "sourceUrl": "https://en.wikiquote.org/wiki/William_Blake",
+   "language": "en"
+  },
+  {
+   "text": "The road of excess leads to the palace of wisdom.",
+   "author": "William Blake",
+   "work": "The Marriage of Heaven and Hell",
+   "sourceUrl": "https://en.wikiquote.org/wiki/William_Blake",
+   "language": "en"
+  },
+  {
+   "text": "Tyger Tyger, burning bright, in the forests of the night.",
+   "author": "William Blake",
+   "work": "The Tyger",
+   "sourceUrl": "https://en.wikiquote.org/wiki/William_Blake",
+   "language": "en"
+  },
+  {
+   "text": "When a man is tired of London, he is tired of life.",
+   "author": "Samuel Johnson",
+   "work": "Life of Johnson (Boswell), 20 September 1777",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Samuel_Johnson",
+   "language": "en"
+  },
+  {
+   "text": "Curiosity is one of the permanent and certain characteristics of a vigorous intellect.",
+   "author": "Samuel Johnson",
+   "work": "The Rambler",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Samuel_Johnson",
+   "language": "en"
+  },
+  {
+   "text": "Well done is better than well said.",
+   "author": "Benjamin Franklin",
+   "work": "Poor Richard's Almanack",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Benjamin_Franklin",
+   "language": "en"
+  },
+  {
+   "text": "I cannot live without books.",
+   "author": "Thomas Jefferson",
+   "work": "Letter to John Adams (1815)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Thomas_Jefferson",
+   "language": "en"
+  },
+  {
+   "text": "Honesty is the first chapter in the book of wisdom.",
+   "author": "Thomas Jefferson",
+   "work": "Letter to Nathaniel Macon (1819)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Thomas_Jefferson",
+   "language": "en"
+  },
+  {
+   "text": "We hold these truths to be self-evident, that all men are created equal.",
+   "author": "Thomas Jefferson",
+   "work": "Declaration of Independence",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Thomas_Jefferson",
+   "language": "en"
+  },
+  {
+   "text": "Government of the people, by the people, for the people, shall not perish from the earth.",
+   "author": "Abraham Lincoln",
+   "work": "Gettysburg Address",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Abraham_Lincoln",
+   "language": "en"
+  },
+  {
+   "text": "With malice toward none, with charity for all.",
+   "author": "Abraham Lincoln",
+   "work": "Second Inaugural Address",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Abraham_Lincoln",
+   "language": "en"
+  },
+  {
+   "text": "A house divided against itself cannot stand.",
+   "author": "Abraham Lincoln",
+   "work": "House Divided Speech (1858)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Abraham_Lincoln",
+   "language": "en"
+  },
+  {
+   "text": "If there is no struggle, there is no progress.",
+   "author": "Frederick Douglass",
+   "work": "West India Emancipation speech (1857)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Frederick_Douglass",
+   "language": "en"
+  },
+  {
+   "text": "I am not afraid of storms, for I am learning how to sail my ship.",
+   "author": "Louisa May Alcott",
+   "work": "Little Women",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Louisa_May_Alcott",
+   "language": "en"
+  },
+  {
+   "text": "Love is a great beautifier.",
+   "author": "Louisa May Alcott",
+   "work": "Little Women",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Louisa_May_Alcott",
+   "language": "en"
+  },
+  {
+   "text": "They also serve who only stand and wait.",
+   "author": "John Milton",
+   "work": "When I Consider How My Light Is Spent (Sonnet 19)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/John_Milton",
+   "language": "en"
+  },
+  {
+   "text": "Nothing contributes so much to tranquilize the mind as a steady purpose.",
+   "author": "Mary Shelley",
+   "work": "Frankenstein",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Mary_Shelley",
+   "language": "en"
+  },
+  {
+   "text": "To err is human; to forgive, divine.",
+   "author": "Alexander Pope",
+   "work": "An Essay on Criticism",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Alexander_Pope",
+   "language": "en"
+  },
+  {
+   "text": "May you live all the days of your life.",
+   "author": "Jonathan Swift",
+   "work": "Polite Conversation",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Jonathan_Swift",
+   "language": "en"
+  },
+  {
+   "text": "One cannot think well, love well, sleep well, if one has not dined well.",
+   "author": "Virginia Woolf",
+   "work": "A Room of One's Own",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Virginia_Woolf",
+   "language": "en"
+  },
+  {
+   "text": "A woman must have money and a room of her own if she is to write fiction.",
+   "author": "Virginia Woolf",
+   "work": "A Room of One's Own",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Virginia_Woolf",
+   "language": "en"
+  },
+  {
+   "text": "The world is too much with us; late and soon, getting and spending, we lay waste our powers.",
+   "author": "William Wordsworth",
+   "work": "The World Is Too Much with Us",
+   "sourceUrl": "https://en.wikiquote.org/wiki/William_Wordsworth",
+   "language": "en"
+  },
+  {
+   "text": "I wandered lonely as a cloud that floats on high o'er vales and hills.",
+   "author": "William Wordsworth",
+   "work": "I Wandered Lonely as a Cloud",
+   "sourceUrl": "https://en.wikiquote.org/wiki/William_Wordsworth",
+   "language": "en"
+  },
+  {
+   "text": "Nature never did betray the heart that loved her.",
+   "author": "William Wordsworth",
+   "work": "Lines Composed a Few Miles Above Tintern Abbey",
+   "sourceUrl": "https://en.wikiquote.org/wiki/William_Wordsworth",
+   "language": "en"
+  },
+  {
+   "text": "To strive, to seek, to find, and not to yield.",
+   "author": "Alfred, Lord Tennyson",
+   "work": "Ulysses",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Alfred%2C_Lord_Tennyson",
+   "language": "en"
+  },
+  {
+   "text": "Things fall apart; the centre cannot hold.",
+   "author": "William Butler Yeats",
+   "work": "The Second Coming",
+   "sourceUrl": "https://en.wikiquote.org/wiki/William_Butler_Yeats",
+   "language": "en"
+  },
+  {
+   "text": "The best lack all conviction, while the worst are full of passionate intensity.",
+   "author": "William Butler Yeats",
+   "work": "The Second Coming",
+   "sourceUrl": "https://en.wikiquote.org/wiki/William_Butler_Yeats",
+   "language": "en"
+  },
+  {
+   "text": "I will arise and go now, and go to Innisfree.",
+   "author": "William Butler Yeats",
+   "work": "The Lake Isle of Innisfree",
+   "sourceUrl": "https://en.wikiquote.org/wiki/William_Butler_Yeats",
+   "language": "en"
+  },
+  {
+   "text": "Words are, of course, the most powerful drug used by mankind.",
+   "author": "Rudyard Kipling",
+   "work": "Speech (1923)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Rudyard_Kipling",
+   "language": "en"
+  },
+  {
+   "text": "Progress is impossible without change, and those who cannot change their minds cannot change anything.",
+   "author": "George Bernard Shaw",
+   "work": "Everybody's Political What's What?",
+   "sourceUrl": "https://en.wikiquote.org/wiki/George_Bernard_Shaw",
+   "language": "en"
+  },
+  {
+   "text": "There is no duty we so much underrate as the duty of being happy.",
+   "author": "Robert Louis Stevenson",
+   "work": "An Apology for Idlers",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Robert_Louis_Stevenson",
+   "language": "en"
+  },
+  {
+   "text": "To travel hopefully is a better thing than to arrive.",
+   "author": "Robert Louis Stevenson",
+   "work": "El Dorado (Virginibus Puerisque)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Robert_Louis_Stevenson",
+   "language": "en"
+  },
+  {
+   "text": "So we beat on, boats against the current, borne back ceaselessly into the past.",
+   "author": "F. Scott Fitzgerald",
+   "work": "The Great Gatsby",
+   "sourceUrl": "https://en.wikiquote.org/wiki/F._Scott_Fitzgerald",
+   "language": "en"
+  },
+  {
+   "text": "A novel is an impression, not an argument.",
+   "author": "Thomas Hardy",
+   "work": "The Profitable Reading of Fiction",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Thomas_Hardy",
+   "language": "en"
+  },
+  {
+   "text": "I never saw a wild thing sorry for itself.",
+   "author": "D. H. Lawrence",
+   "work": "Self-Pity",
+   "sourceUrl": "https://en.wikiquote.org/wiki/D._H._Lawrence",
+   "language": "en"
+  },
+  {
+   "text": "All children, except one, grow up.",
+   "author": "J. M. Barrie",
+   "work": "Peter Pan",
+   "sourceUrl": "https://en.wikiquote.org/wiki/J._M._Barrie",
+   "language": "en"
+  },
+  {
+   "text": "How do I love thee? Let me count the ways.",
+   "author": "Elizabeth Barrett Browning",
+   "work": "Sonnets from the Portuguese, 43",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Elizabeth_Barrett_Browning",
+   "language": "en"
+  },
+  {
+   "text": "Remember me when I am gone away, gone far away into the silent land.",
+   "author": "Christina Rossetti",
+   "work": "Remember",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Christina_Rossetti",
+   "language": "en"
+  },
+  {
+   "text": "Tell me not, in mournful numbers, life is but an empty dream!",
+   "author": "Henry Wadsworth Longfellow",
+   "work": "A Psalm of Life",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Henry_Wadsworth_Longfellow",
+   "language": "en"
+  },
+  {
+   "text": "Into each life some rain must fall, some days must be dark and dreary.",
+   "author": "Henry Wadsworth Longfellow",
+   "work": "The Rainy Day",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Henry_Wadsworth_Longfellow",
+   "language": "en"
+  },
+  {
+   "text": "It is better to offer no excuse than a bad one.",
+   "author": "George Washington",
+   "work": "Letter to Benjamin Harrison (1781)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/George_Washington",
+   "language": "en"
+  },
+  {
+   "text": "Failure is impossible.",
+   "author": "Susan B. Anthony",
+   "work": "Speech, Washington, D.C. (1906)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Susan_B._Anthony",
+   "language": "en"
+  },
+  {
+   "text": "Better to be Socrates dissatisfied than a fool satisfied.",
+   "author": "John Stuart Mill",
+   "work": "Utilitarianism",
+   "sourceUrl": "https://en.wikiquote.org/wiki/John_Stuart_Mill",
+   "language": "en"
+  },
+  {
+   "text": "He who knows only his own side of the case knows little of that.",
+   "author": "John Stuart Mill",
+   "work": "On Liberty",
+   "sourceUrl": "https://en.wikiquote.org/wiki/John_Stuart_Mill",
+   "language": "en"
+  },
+  {
+   "text": "Reading maketh a full man; conference a ready man; and writing an exact man.",
+   "author": "Francis Bacon",
+   "work": "Of Studies",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Francis_Bacon",
+   "language": "en"
+  },
+  {
+   "text": "No man is an island, entire of itself.",
+   "author": "John Donne",
+   "work": "Devotions upon Emergent Occasions, Meditation XVII",
+   "sourceUrl": "https://en.wikiquote.org/wiki/John_Donne",
+   "language": "en"
+  },
+  {
+   "text": "He that dares not grasp the thorn should never crave the rose.",
+   "author": "Anne Brontë",
+   "work": "The Narrow Way",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Anne_Bront%C3%AB",
+   "language": "en"
+  },
+  {
+   "text": "Live all you can; it's a mistake not to.",
+   "author": "Henry James",
+   "work": "The Ambassadors",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Henry_James",
+   "language": "en"
+  },
+  {
+   "text": "Where there is great love, there are always miracles.",
+   "author": "Willa Cather",
+   "work": "Death Comes for the Archbishop",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Willa_Cather",
+   "language": "en"
+  },
+  {
+   "text": "Success is to be measured not so much by the position that one has reached in life as by the obstacles which he has overcome.",
+   "author": "Booker T. Washington",
+   "work": "Up from Slavery",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Booker_T._Washington",
+   "language": "en"
+  },
+  {
+   "text": "No man's knowledge here can go beyond his experience.",
+   "author": "John Locke",
+   "work": "An Essay Concerning Human Understanding",
+   "sourceUrl": "https://en.wikiquote.org/wiki/John_Locke",
+   "language": "en"
+  },
+  {
+   "text": "Facts are stubborn things.",
+   "author": "John Adams",
+   "work": "Argument in Defence of the Soldiers in the Boston Massacre Trials",
+   "sourceUrl": "https://en.wikiquote.org/wiki/John_Adams",
+   "language": "en"
+  },
+  {
+   "text": "We wear the mask that grins and lies.",
+   "author": "Paul Laurence Dunbar",
+   "work": "We Wear the Mask",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Paul_Laurence_Dunbar",
+   "language": "en"
+  },
+  {
+   "text": "Ah, love, let us be true to one another!",
+   "author": "Matthew Arnold",
+   "work": "Dover Beach",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Matthew_Arnold",
+   "language": "en"
+  },
+  {
+   "text": "Glory be to God for dappled things.",
+   "author": "Gerard Manley Hopkins",
+   "work": "Pied Beauty",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Gerard_Manley_Hopkins",
+   "language": "en"
+  },
+  {
+   "text": "Beware the fury of a patient man.",
+   "author": "John Dryden",
+   "work": "Absalom and Achitophel",
+   "sourceUrl": "https://en.wikiquote.org/wiki/John_Dryden",
+   "language": "en"
+  },
+  {
+   "text": "There is no wealth but life.",
+   "author": "John Ruskin",
+   "work": "Unto This Last",
+   "sourceUrl": "https://en.wikiquote.org/wiki/John_Ruskin",
+   "language": "en"
+  },
+  {
+   "text": "Listen to them, the children of the night. What music they make!",
+   "author": "Bram Stoker",
+   "work": "Dracula",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Bram_Stoker",
+   "language": "en"
+  },
+  {
+   "text": "If you fell down yesterday, stand up today.",
+   "author": "H. G. Wells",
+   "work": "The Anatomy of Frustration",
+   "sourceUrl": "https://en.wikiquote.org/wiki/H._G._Wells",
+   "language": "en"
+  },
+  {
+   "text": "Human history becomes more and more a race between education and catastrophe.",
+   "author": "H. G. Wells",
+   "work": "The Outline of History",
+   "sourceUrl": "https://en.wikiquote.org/wiki/H._G._Wells",
+   "language": "en"
+  },
+  {
+   "text": "A man's reach should exceed his grasp, or what's a heaven for?",
+   "author": "Robert Browning",
+   "work": "Andrea del Sarto",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Robert_Browning",
+   "language": "en"
+  },
+  {
+   "text": "Grow old along with me! The best is yet to be.",
+   "author": "Robert Browning",
+   "work": "Rabbi Ben Ezra",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Robert_Browning",
+   "language": "en"
+  },
+  {
+   "text": "Drink to me only with thine eyes, and I will pledge with mine.",
+   "author": "Ben Jonson",
+   "work": "Song: To Celia",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Ben_Jonson",
+   "language": "en"
+  },
+  {
+   "text": "Does the road wind up-hill all the way?",
+   "author": "Christina Rossetti",
+   "work": "Up-Hill",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Christina_Rossetti",
+   "language": "en"
+  },
+  {
+   "text": "Curiouser and curiouser!",
+   "author": "Lewis Carroll",
+   "work": "Alice's Adventures in Wonderland",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Alice's_Adventures_in_Wonderland",
+   "language": "en"
+  },
+  {
+   "text": "We're all mad here. I'm mad. You're mad.",
+   "author": "Lewis Carroll",
+   "work": "Alice's Adventures in Wonderland",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Alice's_Adventures_in_Wonderland",
+   "language": "en"
+  },
+  {
+   "text": "Sometimes I've believed as many as six impossible things before breakfast.",
+   "author": "Lewis Carroll",
+   "work": "Through the Looking-Glass",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Through_the_Looking-Glass",
+   "language": "en"
+  },
+  {
+   "text": "Heaven is under our feet as well as over our heads.",
+   "author": "Henry David Thoreau",
+   "work": "Walden",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Walden",
+   "language": "en"
+  },
+  {
+   "text": "It was the best of times, it was the worst of times.",
+   "author": "Charles Dickens",
+   "work": "A Tale of Two Cities",
+   "sourceUrl": "https://en.wikiquote.org/wiki/A_Tale_of_Two_Cities",
+   "language": "en"
+  },
+  {
+   "text": "It is not down on any map; true places never are.",
+   "author": "Herman Melville",
+   "work": "Moby-Dick",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Moby-Dick",
+   "language": "en"
+  },
+  {
+   "text": "Fools rush in where angels fear to tread.",
+   "author": "Alexander Pope",
+   "work": "An Essay on Criticism",
+   "sourceUrl": "https://en.wikiquote.org/wiki/An_Essay_on_Criticism",
+   "language": "en"
+  },
+  {
+   "text": "Whatever our souls are made of, his and mine are the same.",
+   "author": "Emily Brontë",
+   "work": "Wuthering Heights",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Wuthering_Heights",
+   "language": "en"
+  },
+  {
+   "text": "There is a pleasure in the pathless woods.",
+   "author": "Lord Byron",
+   "work": "Childe Harold's Pilgrimage",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Childe_Harold's_Pilgrimage",
+   "language": "en"
+  },
+  {
+   "text": "She walks in beauty, like the night.",
+   "author": "Lord Byron",
+   "work": "She Walks in Beauty",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Lord_Byron",
+   "language": "en"
+  },
+  {
+   "text": "These are the times that try men's souls.",
+   "author": "Thomas Paine",
+   "work": "The American Crisis",
+   "sourceUrl": "https://en.wikiquote.org/wiki/The_American_Crisis",
+   "language": "en"
+  },
+  {
+   "text": "I love the man that can smile in trouble.",
+   "author": "Thomas Paine",
+   "work": "The American Crisis",
+   "sourceUrl": "https://en.wikiquote.org/wiki/The_American_Crisis",
+   "language": "en"
+  },
+  {
+   "text": "Early to bed and early to rise makes a man healthy, wealthy, and wise.",
+   "author": "Benjamin Franklin",
+   "work": "Poor Richard's Almanack",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Poor_Richard's_Almanack",
+   "language": "en"
+  },
+  {
+   "text": "Water, water, every where, nor any drop to drink.",
+   "author": "Samuel Taylor Coleridge",
+   "work": "The Rime of the Ancient Mariner",
+   "sourceUrl": "https://en.wikiquote.org/wiki/The_Rime_of_the_Ancient_Mariner",
+   "language": "en"
+  },
+  {
+   "text": "He prayeth best, who loveth best all things both great and small.",
+   "author": "Samuel Taylor Coleridge",
+   "work": "The Rime of the Ancient Mariner",
+   "sourceUrl": "https://en.wikiquote.org/wiki/The_Rime_of_the_Ancient_Mariner",
+   "language": "en"
+  },
+  {
+   "text": "'Tis better to have loved and lost than never to have loved at all.",
+   "author": "Alfred, Lord Tennyson",
+   "work": "In Memoriam A.H.H.",
+   "sourceUrl": "https://en.wikiquote.org/wiki/In_Memoriam_A.H.H.",
+   "language": "en"
+  },
+  {
+   "text": "Tomorrow is a new day with no mistakes in it yet.",
+   "author": "Lucy Maud Montgomery",
+   "work": "Anne of Green Gables",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Anne_of_Green_Gables",
+   "language": "en"
+  },
+  {
+   "text": "There is nothing—absolutely nothing—half so much worth doing as simply messing about in boats.",
+   "author": "Kenneth Grahame",
+   "work": "The Wind in the Willows",
+   "sourceUrl": "https://en.wikiquote.org/wiki/The_Wind_in_the_Willows",
+   "language": "en"
+  },
+  {
+   "text": "The mind of man is capable of anything.",
+   "author": "Joseph Conrad",
+   "work": "Heart of Darkness",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Heart_of_Darkness",
+   "language": "en"
+  },
+  {
+   "text": "Over himself, over his own body and mind, the individual is sovereign.",
+   "author": "John Stuart Mill",
+   "work": "On Liberty",
+   "sourceUrl": "https://en.wikiquote.org/wiki/On_Liberty",
+   "language": "en"
+  },
+  {
+   "text": "Hitch your wagon to a star.",
+   "author": "Ralph Waldo Emerson",
+   "work": "Civilization (Society and Solitude)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Ralph_Waldo_Emerson",
+   "language": "en"
+  },
+  {
+   "text": "Don't waste yourself in rejection, nor bark against the bad, but chant the beauty of the good.",
+   "author": "Ralph Waldo Emerson",
+   "work": "Success (Society and Solitude)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Ralph_Waldo_Emerson",
+   "language": "en"
+  },
+  {
+   "text": "We do not count a man's years until he has nothing else to count.",
+   "author": "Ralph Waldo Emerson",
+   "work": "Old Age (Society and Solitude)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Ralph_Waldo_Emerson",
+   "language": "en"
+  },
+  {
+   "text": "I loafe and invite my soul.",
+   "author": "Walt Whitman",
+   "work": "Song of Myself",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Walt_Whitman",
+   "language": "en"
+  },
+  {
+   "text": "I sound my barbaric yawp over the roofs of the world.",
+   "author": "Walt Whitman",
+   "work": "Song of Myself",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Walt_Whitman",
+   "language": "en"
+  },
+  {
+   "text": "Go on till you come to the end: then stop.",
+   "author": "Lewis Carroll",
+   "work": "Alice's Adventures in Wonderland",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Alice's_Adventures_in_Wonderland",
+   "language": "en"
+  },
+  {
+   "text": "The strongest of all warriors are these two — Time and Patience.",
+   "author": "Leo Tolstoy",
+   "work": "War and Peace (1869)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Leo_Tolstoy",
+   "language": "en"
+  },
+  {
+   "text": "Pure and complete sorrow is as impossible as pure and complete joy.",
+   "author": "Leo Tolstoy",
+   "work": "War and Peace (1869)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Leo_Tolstoy",
+   "language": "en"
+  },
+  {
+   "text": "There is only one enduring happiness in life—to live for others.",
+   "author": "Leo Tolstoy",
+   "work": "Family Happiness (1859)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Leo_Tolstoy",
+   "language": "en"
+  },
+  {
+   "text": "The hero of my tale, whom I love with all the power of my soul, whom I have tried to portray in all his beauty, who has been, is, and will be beautiful, is Truth.",
+   "author": "Leo Tolstoy",
+   "work": "Sevastopol in May (1855)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Leo_Tolstoy",
+   "language": "en"
+  },
+  {
+   "text": "It's the great mystery of human life that old grief passes gradually into quiet tender joy.",
+   "author": "Fyodor Dostoevsky",
+   "work": "The Brothers Karamazov (1880)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Fyodor_Dostoevsky",
+   "language": "en"
+  },
+  {
+   "text": "For the secret of man's being is not only to live but to have something to live for.",
+   "author": "Fyodor Dostoevsky",
+   "work": "The Brothers Karamazov (1880)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Fyodor_Dostoevsky",
+   "language": "en"
+  },
+  {
+   "text": "A fool with a heart and no sense is just as unhappy as a fool with sense and no heart.",
+   "author": "Fyodor Dostoevsky",
+   "work": "The Idiot (1869)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Fyodor_Dostoevsky",
+   "language": "en"
+  },
+  {
+   "text": "The best definition of man is: a being that goes on two legs and is ungrateful.",
+   "author": "Fyodor Dostoevsky",
+   "work": "Notes from Underground (1864)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Fyodor_Dostoevsky",
+   "language": "en"
+  },
+  {
+   "text": "Exquisite nature, daydreams, and music say one thing, real life another.",
+   "author": "Anton Chekhov",
+   "work": "In a Native Corner (1897)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Anton_Chekhov",
+   "language": "en"
+  },
+  {
+   "text": "Faith is an aptitude of the spirit. It is, in fact, a talent: you must be born with it.",
+   "author": "Anton Chekhov",
+   "work": "On the Road (1886)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Anton_Chekhov",
+   "language": "en"
+  },
+  {
+   "text": "Only during hard times do people come to understand how difficult it is to be master of their feelings and thoughts.",
+   "author": "Anton Chekhov",
+   "work": "Misfortune (1886)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Anton_Chekhov",
+   "language": "en"
+  },
+  {
+   "text": "A talent is formed in stillness, a character in the world's torrent.",
+   "author": "Johann Wolfgang von Goethe",
+   "work": "Torquato Tasso (1790)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Johann_Wolfgang_von_Goethe",
+   "language": "en"
+  },
+  {
+   "text": "Behaviour is a mirror in which everyone shows his image.",
+   "author": "Johann Wolfgang von Goethe",
+   "work": "Maxims and Reflections (1833)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Johann_Wolfgang_von_Goethe",
+   "language": "en"
+  },
+  {
+   "text": "You really only know when you know little. Doubt grows with knowledge.",
+   "author": "Johann Wolfgang von Goethe",
+   "work": "Maxims and Reflections (1833)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Johann_Wolfgang_von_Goethe",
+   "language": "en"
+  },
+  {
+   "text": "He who does not speak foreign languages knows nothing about his own.",
+   "author": "Johann Wolfgang von Goethe",
+   "work": "Maxims and Reflections (1833)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Johann_Wolfgang_von_Goethe",
+   "language": "en"
+  },
+  {
+   "text": "I tell you: one must still have chaos in one, to give birth to a dancing star.",
+   "author": "Friedrich Nietzsche",
+   "work": "Thus Spoke Zarathustra (1883)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Friedrich_Nietzsche",
+   "language": "en"
+  },
+  {
+   "text": "There is more wisdom in your body than in your deepest philosophy.",
+   "author": "Friedrich Nietzsche",
+   "work": "Thus Spoke Zarathustra (1883)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Friedrich_Nietzsche",
+   "language": "en"
+  },
+  {
+   "text": "Without music, life would be a mistake.",
+   "author": "Friedrich Nietzsche",
+   "work": "Twilight of the Idols (1889)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Friedrich_Nietzsche",
+   "language": "en"
+  },
+  {
+   "text": "If we have our own why in life, we shall get along with almost any how.",
+   "author": "Friedrich Nietzsche",
+   "work": "Twilight of the Idols (1889)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Friedrich_Nietzsche",
+   "language": "en"
+  },
+  {
+   "text": "Our labour preserves us from three great evils -- weariness, vice, and want.",
+   "author": "Voltaire",
+   "work": "Candide (1759)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Voltaire",
+   "language": "en"
+  },
+  {
+   "text": "Prejudice is an opinion without judgement.",
+   "author": "Voltaire",
+   "work": "Dictionnaire philosophique (1764)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Voltaire",
+   "language": "en"
+  },
+  {
+   "text": "We should be considerate to the living; to the dead we owe only the truth.",
+   "author": "Voltaire",
+   "work": "Critique de l'Œdipe (1730)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Voltaire",
+   "language": "en"
+  },
+  {
+   "text": "Virtue is a state of war, and to live in it means one always has some battle to wage against oneself.",
+   "author": "Jean-Jacques Rousseau",
+   "work": "Julie, or the New Heloise (1761)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Jean-Jacques_Rousseau",
+   "language": "en"
+  },
+  {
+   "text": "The thirst after happiness is never extinguished in the heart of man.",
+   "author": "Jean-Jacques Rousseau",
+   "work": "Confessions (1782)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Jean-Jacques_Rousseau",
+   "language": "en"
+  },
+  {
+   "text": "There is only one man who gets his own way—he who can get it single-handed; therefore freedom, not power, is the greatest good.",
+   "author": "Jean-Jacques Rousseau",
+   "work": "Emile, or On Education, Book II (1762)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Jean-Jacques_Rousseau",
+   "language": "en"
+  },
+  {
+   "text": "The greatest thing in the world is to know how to belong to oneself.",
+   "author": "Michel de Montaigne",
+   "work": "Essays, Book I, ch. 39 (1580)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Michel_de_Montaigne",
+   "language": "en"
+  },
+  {
+   "text": "The laws of conscience, which we pretend to be derived from nature, proceed from custom.",
+   "author": "Michel de Montaigne",
+   "work": "Essays, Book I, ch. 22 (1580)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Michel_de_Montaigne",
+   "language": "en"
+  },
+  {
+   "text": "We must not attach knowledge to the mind, we have to incorporate it there.",
+   "author": "Michel de Montaigne",
+   "work": "Essays, Book I, ch. 25 (1580)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Michel_de_Montaigne",
+   "language": "en"
+  },
+  {
+   "text": "There is a remedy for all things but death, which will be sure to lay us out flat some time or other.",
+   "author": "Miguel de Cervantes",
+   "work": "Don Quixote, Part I (1605)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Miguel_de_Cervantes",
+   "language": "en"
+  },
+  {
+   "text": "Fear is sharp-sighted, and can see things underground, and much more in the skies.",
+   "author": "Miguel de Cervantes",
+   "work": "Don Quixote, Part I (1605)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Miguel_de_Cervantes",
+   "language": "en"
+  },
+  {
+   "text": "The brave man carves out his fortune, and every man is the son of his own works.",
+   "author": "Miguel de Cervantes",
+   "work": "Don Quixote, Part I (1605)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Miguel_de_Cervantes",
+   "language": "en"
+  },
+  {
+   "text": "Control your tongue, for from it flow the greatest evils of human life.",
+   "author": "Miguel de Cervantes",
+   "work": "The Colloquy of the Dogs (1613)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Miguel_de_Cervantes",
+   "language": "en"
+  },
+  {
+   "text": "When I had journeyed half of our life's way, I found myself within a shadowed forest,for I had lost the path that does not stray.",
+   "author": "Dante Alighieri",
+   "work": "The Divine Comedy, Inferno, Canto I",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Dante_Alighieri",
+   "language": "en"
+  },
+  {
+   "text": "I saw within Its depth how It conceivesall things in a single volume bound by Love,of which the universe is the scattered leaves.",
+   "author": "Dante Alighieri",
+   "work": "The Divine Comedy, Paradiso, Canto XXXIII",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Dante_Alighieri",
+   "language": "en"
+  },
+  {
+   "text": "Behold a God more powerful than I who comes to rule over me.",
+   "author": "Dante Alighieri",
+   "work": "La Vita Nuova (1293)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Dante_Alighieri",
+   "language": "en"
+  },
+  {
+   "text": "Change your opinions, keep to your principles; change your leaves, keep intact your roots.",
+   "author": "Victor Hugo",
+   "work": "Postscriptum de ma vie (1901)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Victor_Hugo",
+   "language": "en"
+  },
+  {
+   "text": "Music expresses that which cannot be said and on which it is impossible to be silent.",
+   "author": "Victor Hugo",
+   "work": "William Shakespeare (1864)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Victor_Hugo",
+   "language": "en"
+  },
+  {
+   "text": "To put everything in balance is good, to put everything in harmony is better.",
+   "author": "Victor Hugo",
+   "work": "Ninety-Three (1874)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Victor_Hugo",
+   "language": "en"
+  },
+  {
+   "text": "To love or to have loved, that is enough. Ask nothing further. There is no other pearl to be found in the dark folds of life. To love is a consummation.",
+   "author": "Victor Hugo",
+   "work": "Les Misérables (1862)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Victor_Hugo",
+   "language": "en"
+  },
+  {
+   "text": "Procrastination is the thief of time.",
+   "author": "Edward Young",
+   "work": "Night Thoughts. Night i. Line 393.",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/27889",
+   "language": "en"
+  },
+  {
+   "text": "Equality may be a right, but no power on earth can convert it into fact.",
+   "author": "Honoré de Balzac",
+   "work": "La Duchesse de Langeais (1834)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Honor%C3%A9_de_Balzac",
+   "language": "en"
+  },
+  {
+   "text": "People exaggerate both happiness and unhappiness; we are never so fortunate nor so unfortunate as people say we are.",
+   "author": "Honoré de Balzac",
+   "work": "Modeste Mignon (1844)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Honor%C3%A9_de_Balzac",
+   "language": "en"
+  },
+  {
+   "text": "Be regular and orderly in your life like a bourgeois, so that you may be violent and original in your work.",
+   "author": "Gustave Flaubert",
+   "work": "Correspondence, letter to Gertrude Tennant (1876)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Gustave_Flaubert",
+   "language": "en"
+  },
+  {
+   "text": "An author in his book must be like God in the universe, present everywhere and visible nowhere.",
+   "author": "Gustave Flaubert",
+   "work": "Letters to Louise Colet (1852)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Gustave_Flaubert",
+   "language": "en"
+  },
+  {
+   "text": "Our ignorance of history causes us to slander our own times.",
+   "author": "Gustave Flaubert",
+   "work": "Letters to George Sand (1871)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Gustave_Flaubert",
+   "language": "en"
+  },
+  {
+   "text": "This life is a hospital where each patient is possessed by the desire to change his bed.",
+   "author": "Charles Baudelaire",
+   "work": "Le Spleen de Paris (1869)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Charles_Baudelaire",
+   "language": "en"
+  },
+  {
+   "text": "The study of beauty is a duel in which the artist cries out in terror before being defeated.",
+   "author": "Charles Baudelaire",
+   "work": "Le Spleen de Paris (1869)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Charles_Baudelaire",
+   "language": "en"
+  },
+  {
+   "text": "Dance can reveal everything mysterious that is hidden in music, and it has the additional merit of being human and palpable. Dancing is poetry with arms and legs.",
+   "author": "Charles Baudelaire",
+   "work": "La Fanfarlo (1847)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Charles_Baudelaire",
+   "language": "en"
+  },
+  {
+   "text": "A work of art is good if it has grown out of necessity.",
+   "author": "Rainer Maria Rilke",
+   "work": "Letters to a Young Poet (1929)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Rainer_Maria_Rilke",
+   "language": "en"
+  },
+  {
+   "text": "I could give you no advice but this: to go into yourself and to explore the depths where your life wells forth.",
+   "author": "Rainer Maria Rilke",
+   "work": "Letters to a Young Poet (1929)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Rainer_Maria_Rilke",
+   "language": "en"
+  },
+  {
+   "text": "Death is the side of life which is turned away from us.",
+   "author": "Rainer Maria Rilke",
+   "work": "Letter to W. von Hulewicz (1925)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Rainer_Maria_Rilke",
+   "language": "en"
+  },
+  {
+   "text": "A book must be an ice-axe to break the seas frozen inside our soul.",
+   "author": "Franz Kafka",
+   "work": "Letter to Oskar Pollak (1904)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Franz_Kafka",
+   "language": "en"
+  },
+  {
+   "text": "The history of mankind is the instant between two strides taken by a traveler.",
+   "author": "Franz Kafka",
+   "work": "The Blue Octavo Notebooks (1917-1919)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Franz_Kafka",
+   "language": "en"
+  },
+  {
+   "text": "Even that has its reason; it is often better to be in chains than to be free.",
+   "author": "Franz Kafka",
+   "work": "The Trial (1925)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Franz_Kafka",
+   "language": "en"
+  },
+  {
+   "text": "The spirit of truth and the spirit of freedom — these are the pillars of society.",
+   "author": "Henrik Ibsen",
+   "work": "The Pillars of Society (1877)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Henrik_Ibsen",
+   "language": "en"
+  },
+  {
+   "text": "If you take the life lie from an average man, you take away his happiness as well.",
+   "author": "Henrik Ibsen",
+   "work": "The Wild Duck (1884)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Henrik_Ibsen",
+   "language": "en"
+  },
+  {
+   "text": "You see, the point is that the strongest man in the world is he who stands most alone.",
+   "author": "Henrik Ibsen",
+   "work": "An Enemy of the People (1882)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Henrik_Ibsen",
+   "language": "en"
+  },
+  {
+   "text": "There can be no freedom or beauty about a home life that depends on borrowing and debt.",
+   "author": "Henrik Ibsen",
+   "work": "A Doll's House (1879)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Henrik_Ibsen",
+   "language": "en"
+  },
+  {
+   "text": "To travel is to live.",
+   "author": "Hans Christian Andersen",
+   "work": "The Fairy Tale of My Life (1855)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Hans_Christian_Andersen",
+   "language": "en"
+  },
+  {
+   "text": "Death walks faster than the wind and never returns what he has taken.",
+   "author": "Hans Christian Andersen",
+   "work": "The Story of a Mother (1848)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Hans_Christian_Andersen",
+   "language": "en"
+  },
+  {
+   "text": "Nothing has such power to broaden the mind as the ability to investigate systematically and truly all that comes under thy observation in life.",
+   "author": "Marcus Aurelius",
+   "work": "Meditations, Book III",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Marcus_Aurelius",
+   "language": "en"
+  },
+  {
+   "text": "Think not disdainfully of death, but look on it with favor; for even death is one of the things that Nature wills.",
+   "author": "Marcus Aurelius",
+   "work": "Meditations, Book IX",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Marcus_Aurelius",
+   "language": "en"
+  },
+  {
+   "text": "You will find rest from vain fancies if you perform every act in life as though it were your last.",
+   "author": "Marcus Aurelius",
+   "work": "Meditations, Book II",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Marcus_Aurelius",
+   "language": "en"
+  },
+  {
+   "text": "Shame on the soul, to falter on the road of life while the body still perseveres.",
+   "author": "Marcus Aurelius",
+   "work": "Meditations, Book VI",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Marcus_Aurelius",
+   "language": "en"
+  },
+  {
+   "text": "No man can have a peaceful life who thinks too much about lengthening it.",
+   "author": "Seneca the Younger",
+   "work": "Moral Letters to Lucilius, Letter IV",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Seneca_the_Younger",
+   "language": "en"
+  },
+  {
+   "text": "It is not the man who has too little, but the man who craves more, that is poor.",
+   "author": "Seneca the Younger",
+   "work": "Moral Letters to Lucilius, Letter II",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Seneca_the_Younger",
+   "language": "en"
+  },
+  {
+   "text": "For love of bustle is not industry – it is only the restlessness of a hunted mind.",
+   "author": "Seneca the Younger",
+   "work": "Moral Letters to Lucilius, Letter III",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Seneca_the_Younger",
+   "language": "en"
+  },
+  {
+   "text": "The primary indication, to my thinking, of a well-ordered mind is a man’s ability to remain in one place and linger in his own company.",
+   "author": "Seneca the Younger",
+   "work": "Moral Letters to Lucilius, Letter II",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Seneca_the_Younger",
+   "language": "en"
+  },
+  {
+   "text": "Wonder is the feeling of a philosopher, and philosophy begins in wonder.",
+   "author": "Plato",
+   "work": "Theaetetus",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Plato",
+   "language": "en"
+  },
+  {
+   "text": "The beginning in every task is the chief thing.",
+   "author": "Plato",
+   "work": "The Republic, Book II",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Plato",
+   "language": "en"
+  },
+  {
+   "text": "Neither family, nor privilege, nor wealth, nor anything but Love can light that beacon which a man must steer by when he sets out to live the better life.",
+   "author": "Plato",
+   "work": "The Symposium",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Plato",
+   "language": "en"
+  },
+  {
+   "text": "One swallow does not make a spring, nor does one sunny day; similarly, one day or a short time does not make a man blessed and happy.",
+   "author": "Aristotle",
+   "work": "Nicomachean Ethics, Book I",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Aristotle",
+   "language": "en"
+  },
+  {
+   "text": "For the things we have to learn before we can do, we learn by doing.",
+   "author": "Aristotle",
+   "work": "Nicomachean Ethics, Book II",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Aristotle",
+   "language": "en"
+  },
+  {
+   "text": "Poetry is finer and more philosophical than history; for poetry expresses the universal, and history only the particular.",
+   "author": "Aristotle",
+   "work": "Poetics",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Aristotle",
+   "language": "en"
+  },
+  {
+   "text": "What it lies in our power to do, it lies in our power not to do.",
+   "author": "Aristotle",
+   "work": "Nicomachean Ethics, Book III",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Aristotle",
+   "language": "en"
+  },
+  {
+   "text": "Learning without thought is labor lost; thought without learning is perilous.",
+   "author": "Confucius",
+   "work": "Analects, Book II",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Confucius",
+   "language": "en"
+  },
+  {
+   "text": "What you do not want done to yourself, do not do to others.",
+   "author": "Confucius",
+   "work": "Analects, Book XV",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Confucius",
+   "language": "en"
+  },
+  {
+   "text": "They who know the truth are not equal to those who love it, and they who love it are not equal to those who delight in it.",
+   "author": "Confucius",
+   "work": "Analects, Book VI",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Confucius",
+   "language": "en"
+  },
+  {
+   "text": "Knowing others is intelligence; knowing yourself is true wisdom. Mastering others is strength; mastering yourself is true power.",
+   "author": "Laozi",
+   "work": "Tao Te Ching, ch. 33",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Laozi",
+   "language": "en"
+  },
+  {
+   "text": "A journey of a thousand li starts with a single step.",
+   "author": "Laozi",
+   "work": "Tao Te Ching, ch. 64",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Laozi",
+   "language": "en"
+  },
+  {
+   "text": "To attain knowledge, add things every day. To attain wisdom, remove things every day.",
+   "author": "Laozi",
+   "work": "Tao Te Ching, ch. 48",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Laozi",
+   "language": "en"
+  },
+  {
+   "text": "Love is the water of life; receive it in thy heart and soul.",
+   "author": "Rumi",
+   "work": "Diwan-i-Shams-i-Tabriz",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Rumi",
+   "language": "en"
+  },
+  {
+   "text": "Though the ruby has no stamp, what matters it? Love is fearless in the midst of the sea of fear.",
+   "author": "Rumi",
+   "work": "Diwan-i-Shams-i-Tabriz",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Rumi",
+   "language": "en"
+  },
+  {
+   "text": "Anyone in whom the troublemaking self has died, sun and cloud obey. As his heart is afire with knowledge and love, the sun cannot burn him.",
+   "author": "Rumi",
+   "work": "Masnavi, Book I",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Rumi",
+   "language": "en"
+  },
+  {
+   "text": "Of threats of Hell and Hopes of Paradise! One thing at least is certain — This Life flies.",
+   "author": "Omar Khayyam",
+   "work": "Rubáiyát of Omar Khayyám (FitzGerald translation)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Omar_Khayy%C3%A1m",
+   "language": "en"
+  },
+  {
+   "text": "Oh, come with old Khayyam, and leave the Wise To talk; one thing is certain, that Life flies; One thing is certain, and the Rest is Lies; The Flower that once has blown for ever dies.",
+   "author": "Omar Khayyam",
+   "work": "Rubáiyát of Omar Khayyám (FitzGerald translation)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Omar_Khayy%C3%A1m",
+   "language": "en"
+  },
+  {
+   "text": "Man is a cup, his soul the wine therein, Flesh is a pipe, spirit the voice therein, O Khayyam have you fathomed what man is? A magic lantern with a light therein.",
+   "author": "Omar Khayyam",
+   "work": "Rubáiyát of Omar Khayyám (Whinfield translation)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Omar_Khayy%C3%A1m",
+   "language": "en"
+  },
+  {
+   "text": "Every day is a journey, and the journey itself is home.",
+   "author": "Matsuo Bashō",
+   "work": "The Narrow Road to the Interior (1702)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Matsuo_Bash%C5%8D",
+   "language": "en"
+  },
+  {
+   "text": "There's nothing so intriguing as living alone.",
+   "author": "Matsuo Bashō",
+   "work": "Haiku prose, as translated in The Essential Haiku (1994)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Matsuo_Bash%C5%8D",
+   "language": "en"
+  },
+  {
+   "text": "Seek not the paths of the ancients; Seek that which the ancients sought.",
+   "author": "Matsuo Bashō",
+   "work": "Words by a Brushwood Gate",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Matsuo_Bash%C5%8D",
+   "language": "en"
+  },
+  {
+   "text": "Man goes into the noisy crowd to drown his own clamour of silence.",
+   "author": "Rabindranath Tagore",
+   "work": "Stray Birds (1916)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Rabindranath_Tagore",
+   "language": "en"
+  },
+  {
+   "text": "Clouds come floating into my life from other days no longer to shed rain or usher storm but to give colour to my sunset sky.",
+   "author": "Rabindranath Tagore",
+   "work": "Stray Birds (1916)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Rabindranath_Tagore",
+   "language": "en"
+  },
+  {
+   "text": "Let your life lightly dance on the edges of Time like dew on the tip of a leaf.",
+   "author": "Rabindranath Tagore",
+   "work": "The Gardener (1915)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Rabindranath_Tagore",
+   "language": "en"
+  },
+  {
+   "text": "The truth comes as conqueror only because we have lost the art of receiving it as guest.",
+   "author": "Rabindranath Tagore",
+   "work": "The Fourfold Way of India (1924)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Rabindranath_Tagore",
+   "language": "en"
+  },
+  {
+   "text": "I would have written a shorter letter, but I did not have the time.",
+   "author": "Blaise Pascal",
+   "work": "Provincial Letters, Letter XVI (1656)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Blaise_Pascal",
+   "language": "en"
+  },
+  {
+   "text": "People almost invariably arrive at their beliefs not on the basis of proof but on the basis of what they find attractive.",
+   "author": "Blaise Pascal",
+   "work": "De l'Art de persuader (1658)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Blaise_Pascal",
+   "language": "en"
+  },
+  {
+   "text": "Wealth is like sea-water; the more we drink, the thirstier we become.",
+   "author": "Arthur Schopenhauer",
+   "work": "Aphorisms on the Wisdom of Life (1851)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Arthur_Schopenhauer",
+   "language": "en"
+  },
+  {
+   "text": "Every man takes the limits of his own field of vision for the limits of the world.",
+   "author": "Arthur Schopenhauer",
+   "work": "Studies in Pessimism (1851)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Arthur_Schopenhauer",
+   "language": "en"
+  },
+  {
+   "text": "There is no more mistaken path to happiness than worldliness, revelry, high life.",
+   "author": "Arthur Schopenhauer",
+   "work": "Essays (1851)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Arthur_Schopenhauer",
+   "language": "en"
+  },
+  {
+   "text": "Life can only be understood backwards; but it must be lived forwards.",
+   "author": "Søren Kierkegaard",
+   "work": "Journals (1845)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/S%C3%B8ren_Kierkegaard",
+   "language": "en"
+  },
+  {
+   "text": "The truth is a trap: you can not get it without it getting you; you cannot get the truth by capturing it, only by its capturing you.",
+   "author": "Søren Kierkegaard",
+   "work": "Journals (1854)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/S%C3%B8ren_Kierkegaard",
+   "language": "en"
+  },
+  {
+   "text": "It belongs to the imperfection of everything human that man can only attain his desire by passing through its opposite.",
+   "author": "Søren Kierkegaard",
+   "work": "Journals (1841)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/S%C3%B8ren_Kierkegaard",
+   "language": "en"
+  },
+  {
+   "text": "For it is not death or pain that is to be feared, but the fear of pain or death.",
+   "author": "Epictetus",
+   "work": "Discourses, Book II",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Epictetus",
+   "language": "en"
+  },
+  {
+   "text": "Practice yourself, for heaven's sake, in little things; and thence proceed to greater.",
+   "author": "Epictetus",
+   "work": "Discourses, Book I",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Epictetus",
+   "language": "en"
+  },
+  {
+   "text": "For freedom is not acquired by satisfying yourself with what you desire, but by destroying your desire.",
+   "author": "Epictetus",
+   "work": "Discourses, Book IV",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Epictetus",
+   "language": "en"
+  },
+  {
+   "text": "For friendship makes prosperity more shining and lessens adversity by dividing and sharing it.",
+   "author": "Cicero",
+   "work": "Laelius de Amicitia (44 BC)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Cicero",
+   "language": "en"
+  },
+  {
+   "text": "Time destroys the figments of the imagination, while confirming the judgments of nature.",
+   "author": "Cicero",
+   "work": "De Natura Deorum (45 BC)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Cicero",
+   "language": "en"
+  },
+  {
+   "text": "Whatever befalls in accordance with Nature should be accounted good.",
+   "author": "Cicero",
+   "work": "Cato Maior de Senectute (44 BC)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Cicero",
+   "language": "en"
+  },
+  {
+   "text": "To flee vice is the beginning of virtue, and to have got rid of folly is the beginning of wisdom.",
+   "author": "Horace",
+   "work": "Epistles, Book I",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Horace",
+   "language": "en"
+  },
+  {
+   "text": "Sky, not spirit, do they change, those who cross the sea.",
+   "author": "Horace",
+   "work": "Epistles, Book I",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Horace",
+   "language": "en"
+  },
+  {
+   "text": "Life's short span forbids us to enter on far reaching hopes.",
+   "author": "Horace",
+   "work": "Odes, Book I",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Horace",
+   "language": "en"
+  },
+  {
+   "text": "Hateful to me as the gates of Hades is the man who hides one thing in his heart and speaks another.",
+   "author": "Homer",
+   "work": "Iliad, Book IX",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Homer",
+   "language": "en"
+  },
+  {
+   "text": "Life and death are balanced as it were on the edge of a razor.",
+   "author": "Homer",
+   "work": "Iliad, Book X",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Homer",
+   "language": "en"
+  },
+  {
+   "text": "So long as you are secure you will count many friends; if your life becomes clouded you will be alone.",
+   "author": "Ovid",
+   "work": "Tristia, Book I",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Ovid",
+   "language": "en"
+  },
+  {
+   "text": "Water belongs to us all. Nature did not make the sun one person's property, nor air, nor water, cool and clear.",
+   "author": "Ovid",
+   "work": "Metamorphoses, Book VI",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Ovid",
+   "language": "en"
+  },
+  {
+   "text": "A crust eaten in peace is better than a banquet partaken in anxiety.",
+   "author": "Aesop",
+   "work": "The Town Mouse and the Country Mouse",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Aesop",
+   "language": "en"
+  },
+  {
+   "text": "Beware lest you lose the substance by grasping at the shadow.",
+   "author": "Aesop",
+   "work": "The Dog and the Shadow",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Aesop",
+   "language": "en"
+  },
+  {
+   "text": "Where they have burned books, they will end in burning human beings.",
+   "author": "Heinrich Heine",
+   "work": "Almansor (1823)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Heinrich_Heine",
+   "language": "en"
+  },
+  {
+   "text": "Music is a strange thing. I would almost say it is a miracle.",
+   "author": "Heinrich Heine",
+   "work": "Letters on the French Stage (1837)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Heinrich_Heine",
+   "language": "en"
+  },
+  {
+   "text": "What's old collapses, times change, And new life blossoms in the ruins.",
+   "author": "Friedrich Schiller",
+   "work": "Wilhelm Tell (1804)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Friedrich_Schiller",
+   "language": "en"
+  },
+  {
+   "text": "Man is created free, and is free, Though he be born in chains.",
+   "author": "Friedrich Schiller",
+   "work": "Die Worte des Glaubens (1797)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Friedrich_Schiller",
+   "language": "en"
+  },
+  {
+   "text": "Only through Beauty's morning gate, dost thou enter the land of Knowledge.",
+   "author": "Friedrich Schiller",
+   "work": "Die Künstler (1789)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Friedrich_Schiller",
+   "language": "en"
+  },
+  {
+   "text": "O otimismo é, e deve ser, o ânimo dos que combatem e aspiram ao bem comum.",
+   "author": "Afrânio Peixoto",
+   "work": "citado em Revista internacional de espiritismo",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Afr%C3%A2nio_Peixoto",
+   "language": "pt"
+  },
+  {
+   "text": "O erro vulgar consiste em confundir o desejar com o querer. O desejo mede obstáculos; a vontade vence-os.",
+   "author": "Alexandre Herculano",
+   "work": "Da origem e estabelecimento da Inquisição em Portugal, tomo III",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Alexandre_Herculano",
+   "language": "pt"
+  },
+  {
+   "text": "A mãe é a mais bela das obras de Deus",
+   "author": "Almeida Garrett",
+   "work": "Obras, vol. 17 (1859)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Almeida_Garrett",
+   "language": "pt"
+  },
+  {
+   "text": "Tem cheiro a luz, a manhã nasce... Oh sonora audição colorida do aroma!",
+   "author": "Alphonsus de Guimaraens",
+   "work": "Poesias: sonetos da ausência nostálgica dos anjos",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Alphonsus_de_Guimaraens",
+   "language": "pt"
+  },
+  {
+   "text": "Quando Ismália enlouqueceu, Pôs-se na torre a sonhar... Viu uma lua no céu, Viu outra lua no mar.",
+   "author": "Alphonsus de Guimaraens",
+   "work": "Pastoral aos crentes do amor e da morte",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Alphonsus_de_Guimaraens",
+   "language": "pt"
+  },
+  {
+   "text": "Chorava porque era moço, porque não tinha vivido bastante para saber que a vida é uma enorme decepção.",
+   "author": "Aluísio Azevedo",
+   "work": "Uma lágrima de mulher",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Alu%C3%ADsio_Azevedo",
+   "language": "pt"
+  },
+  {
+   "text": "Eram cinco horas da manhã e o cortiço acordava, abrindo, não os olhos, mas a sua infinidade de portas e janelas alinhadas.",
+   "author": "Aluísio Azevedo",
+   "work": "O cortiço, capítulo III",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Alu%C3%ADsio_Azevedo",
+   "language": "pt"
+  },
+  {
+   "text": "Quem possui a terra, possui o homem.",
+   "author": "André Rebouças",
+   "work": "citado em Quem possui a terra, possui o homem (MST)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Andr%C3%A9_Rebou%C3%A7as",
+   "language": "pt"
+  },
+  {
+   "text": "A Terra é base de tudo; fundamento e alicerce de todos os edifícios materiais e imateriais.",
+   "author": "André Rebouças",
+   "work": "Revista de Engenharia, 14 de junho de 1890",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Andr%C3%A9_Rebou%C3%A7as",
+   "language": "pt"
+  },
+  {
+   "text": "Vou semear a doutrina de Jesus e de Tolstoi; de Trabalho e de Humildade; de Sacrifício e de Abnegação.",
+   "author": "André Rebouças",
+   "work": "Registro de correspondência, 3 de março de 1892",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Andr%C3%A9_Rebou%C3%A7as",
+   "language": "pt"
+  },
+  {
+   "text": "O livro é um mudo que fala, um surdo que responde, um cego que guia, um morto que vive.",
+   "author": "Padre António Vieira",
+   "work": "Sermões, vol. 6",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Padre_Ant%C3%B4nio_Vieira",
+   "language": "pt"
+  },
+  {
+   "text": "Para falar ao vento bastam palavras; para falar ao coração são necessárias obras.",
+   "author": "Padre António Vieira",
+   "work": "Sermão da Sexagésima, parte IV",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Padre_Ant%C3%B4nio_Vieira",
+   "language": "pt"
+  },
+  {
+   "text": "O dia que faz a vida, esse mesmo a desfaz.",
+   "author": "Padre António Vieira",
+   "work": "Sermão da Quarta-feira de Cinzas (1672)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Padre_Ant%C3%B4nio_Vieira",
+   "language": "pt"
+  },
+  {
+   "text": "Se servistes à pátria, que vos foi ingrata, vós fizestes o que devíeis, ela o que costuma.",
+   "author": "Padre António Vieira",
+   "work": "Sermão da Terceira Quarta-Feira da Quaresma",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Padre_Ant%C3%B4nio_Vieira",
+   "language": "pt"
+  },
+  {
+   "text": "Mas quem de amor nos lábios traz doçura/Esse é que leva a flor de uma alma pura!",
+   "author": "Antero de Quental",
+   "work": "O sol do belo",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Antero_de_Quental",
+   "language": "pt"
+  },
+  {
+   "text": "O que exijo de uma peça de teatro é que seja lógica, bem escrita, e me divirta, fazendo-me rir ou sensibilizando-me.",
+   "author": "Artur Azevedo",
+   "work": "citado em As comédias de Artur Azevedo (Neves, 2006)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Artur_Azevedo",
+   "language": "pt"
+  },
+  {
+   "text": "Tudo é relativo neste mundo, filha. O culto da arte pode existir e existe mesmo num mambembe.",
+   "author": "Artur Azevedo",
+   "work": "O mambembe, primeiro ato",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Artur_Azevedo",
+   "language": "pt"
+  },
+  {
+   "text": "Que ninguém doma um coração de poeta!",
+   "author": "Augusto dos Anjos",
+   "work": "Eu (1912)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Augusto_dos_Anjos",
+   "language": "pt"
+  },
+  {
+   "text": "Ah! Dentro de toda a alma existe a prova De que a dor como um dardo se renova Quando o prazer barbaramente a ataca.",
+   "author": "Augusto dos Anjos",
+   "work": "Monólogo de uma sombra, em Eu (1912)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Augusto_dos_Anjos",
+   "language": "pt"
+  },
+  {
+   "text": "Considero o amor, quando ele é puro, Um sentimento imaterial, sublime, Que ultrapassa as barreiras do futuro E a que nem mesmo a morte enfim redime!",
+   "author": "Augusto dos Anjos",
+   "work": "Idealismo, em Eu (1912)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Augusto_dos_Anjos",
+   "language": "pt"
+  },
+  {
+   "text": "Nestes mares sem bonança, Boiando sem esperança, Meu baixel em vão se cansa Por ganhar o amigo porto; Em sinistro negro véu Minha estrela se escondeu; Não vejo luzir no céu Nenhum lume de conforto.",
+   "author": "Bernardo Guimarães",
+   "work": "Desalento (poema)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Bernardo_Guimar%C3%A3es",
+   "language": "pt"
+  },
+  {
+   "text": "O amor é uma luz que não deixa escurecer a vida.",
+   "author": "Camilo Castelo Branco",
+   "work": "Lágrimas abençoadas, livro I, capítulo XXIV",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Camilo_Castelo_Branco",
+   "language": "pt"
+  },
+  {
+   "text": "Nos livros aprendi a fugir ao mal sem o experimentar.",
+   "author": "Camilo Castelo Branco",
+   "work": "O bem e o mal",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Camilo_Castelo_Branco",
+   "language": "pt"
+  },
+  {
+   "text": "A candura nem sempre é bela.",
+   "author": "Camilo Castelo Branco",
+   "work": "Coração, cabeça e estômago",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Camilo_Castelo_Branco",
+   "language": "pt"
+  },
+  {
+   "text": "Os dias prósperos não vêm acaso; são granjeados, como as searas, com muita fadiga e com muitos intervalos de desalento.",
+   "author": "Camilo Castelo Branco",
+   "work": "Obras, vol. 31",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Camilo_Castelo_Branco",
+   "language": "pt"
+  },
+  {
+   "text": "É meu dever de médico, é a solidariedade humana que me orienta.",
+   "author": "Carlos Chagas",
+   "work": "Conferência na Academia Nacional de Medicina, 6 de dezembro de 1923",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Carlos_Chagas",
+   "language": "pt"
+  },
+  {
+   "text": "O laboratório apenas prolonga a enfermaria.",
+   "author": "Carlos Chagas",
+   "work": "Aula inaugural da cátedra de Medicina Tropical (1926)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Carlos_Chagas",
+   "language": "pt"
+  },
+  {
+   "text": "O poeta é o músico da inteligência, assim como o músico é o poeta do ouvido.",
+   "author": "Castro Alves",
+   "work": "Impressões da leitura das poesias do Sr. A. A. de Mendonça, em Relíquias",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Castro_Alves",
+   "language": "pt"
+  },
+  {
+   "text": "O poeta é uma harpa entregue às ventanias da noite, onde a brisa acha um canto de amor, o vento frio das desoras um lamento, o vendaval um trono lúgubre de morte.",
+   "author": "Castro Alves",
+   "work": "Impressões da leitura das poesias do Sr. A. A. de Mendonça, em Relíquias",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Castro_Alves",
+   "language": "pt"
+  },
+  {
+   "text": "A poesia é um sacerdócio. — Seu Deus — o belo. — Seu turibulário — o Poeta.",
+   "author": "Castro Alves",
+   "work": "Poesia, em Relíquias",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Castro_Alves",
+   "language": "pt"
+  },
+  {
+   "text": "Esperança! Doce palavra feita de bruma efêmera que o clarão do ideal enche de íris maravilhosos.",
+   "author": "Coelho Neto",
+   "work": "citado em Dicionário de pensamentos da língua portuguesa (Pându, 1962)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Coelho_Neto",
+   "language": "pt"
+  },
+  {
+   "text": "A vigília é a penitência maior; por isso foi escolhida a insônia para companheira do remorso",
+   "author": "Coelho Neto",
+   "work": "citado em Dicionário de pensamentos da língua portuguesa (Pându, 1962)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Coelho_Neto",
+   "language": "pt"
+  },
+  {
+   "text": "Do apartamento de Dora Ouve-se o ruído lá fora Do carnaval que já vem. O samba do morro desce E a gente do morro esquece Do gosto que a vida tem.",
+   "author": "Cruz e Sousa",
+   "work": "Carnaval de ontem e de hoje (poema)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Cruz_e_Sousa",
+   "language": "pt"
+  },
+  {
+   "text": "Para as Estrelas de cristais gelados As ânsias e os desejos vão subindo, Galgando azuis e siderais noivados De nuvens brancas a amplidão vestindo...",
+   "author": "Cruz e Sousa",
+   "work": "Siderações (poema)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Cruz_e_Sousa",
+   "language": "pt"
+  },
+  {
+   "text": "Não há nada novo sob o Sol, e a eterna repetição das coisas é eterna repetição dos males.",
+   "author": "Eça de Queirós",
+   "work": "A cidade e as serras",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/E%C3%A7a_de_Queiroz",
+   "language": "pt"
+  },
+  {
+   "text": "Não há nada mais difícil que ser claro e breve: é necessário ter gênio.",
+   "author": "Eça de Queirós",
+   "work": "O crime do padre Amaro",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/E%C3%A7a_de_Queiroz",
+   "language": "pt"
+  },
+  {
+   "text": "Para ensinar ha uma formalidadezinha a cumprir — saber.",
+   "author": "Eça de Queirós",
+   "work": "Notas contemporâneas",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/E%C3%A7a_de_Queiroz",
+   "language": "pt"
+  },
+  {
+   "text": "Não há ideia mais consoladora do que esta - que eu, e tu, e aquele monte, e o Sol que, agora, se esconde são moléculas do mesmo Todo, governadas pela mesma Lei, rolando para o mesmo Fim.",
+   "author": "Eça de Queirós",
+   "work": "Civilização, em Contos",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/E%C3%A7a_de_Queiroz",
+   "language": "pt"
+  },
+  {
+   "text": "O sertanejo é, antes de tudo, um forte.",
+   "author": "Euclides da Cunha",
+   "work": "Os sertões (1902), O homem, III",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Euclides_da_Cunha",
+   "language": "pt"
+  },
+  {
+   "text": "Estamos condenados à civilização. Ou progredimos, ou desaparecemos.",
+   "author": "Euclides da Cunha",
+   "work": "Os sertões (1902), O homem, I",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Euclides_da_Cunha",
+   "language": "pt"
+  },
+  {
+   "text": "Não é o bárbaro que nos ameaça, é a civilização que nos apavora.",
+   "author": "Euclides da Cunha",
+   "work": "Temores vãos, em Contrastes e confrontos (1907)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Euclides_da_Cunha",
+   "language": "pt"
+  },
+  {
+   "text": "A mais tremenda das armas, Pior que a durindana, Atendei, meus bons amigos: Se apelida: - a língua humana!",
+   "author": "Fagundes Varela",
+   "work": "A língua humana (poema)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Fagundes_Varela",
+   "language": "pt"
+  },
+  {
+   "text": "A felicidade está fora da felicidade.",
+   "author": "Fernando Pessoa",
+   "work": "Livro do desassossego, vol. 2",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Fernando_Pessoa",
+   "language": "pt"
+  },
+  {
+   "text": "A literatura, como toda a arte, é uma confissão de que a vida não basta.",
+   "author": "Fernando Pessoa",
+   "work": "Obras em prosa",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Fernando_Pessoa",
+   "language": "pt"
+  },
+  {
+   "text": "Nunca ninguém se perdeu / Tudo é verdade e caminho.",
+   "author": "Fernando Pessoa",
+   "work": "Obra poética",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Fernando_Pessoa",
+   "language": "pt"
+  },
+  {
+   "text": "Pedi tão pouco à vida e mesmo esse pouco a vida me negou",
+   "author": "Fernando Pessoa",
+   "work": "Livro do desassossego, vol. II",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Fernando_Pessoa",
+   "language": "pt"
+  },
+  {
+   "text": "Ser poeta é ser mais alto, é ser maior Do que os homens! Morder como quem beija! ser mendigo e dar como quem seja Rei do Reino de Aquém e de Além Dor!",
+   "author": "Florbela Espanca",
+   "work": "Ser poeta, em Sonetos completos",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Florbela_Espanca",
+   "language": "pt"
+  },
+  {
+   "text": "Há uma primavera em cada vida é preciso cantá-la assim florida.",
+   "author": "Florbela Espanca",
+   "work": "Charneca em flor",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Florbela_Espanca",
+   "language": "pt"
+  },
+  {
+   "text": "As almas das poetisas são todas feitas de luz, como as dos astros: não ofuscam, iluminam...",
+   "author": "Florbela Espanca",
+   "work": "O dominó preto, em Contos — À margem dum soneto",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Florbela_Espanca",
+   "language": "pt"
+  },
+  {
+   "text": "Todas as minhas cartas de amor não são mais que a realização da minha necessidade de fazer frases.",
+   "author": "Florbela Espanca",
+   "work": "Diário, 16 de julho de 1930",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Florbela_Espanca",
+   "language": "pt"
+  },
+  {
+   "text": "A história de Pernambuco nos oferece exemplos de heroísmo e grandeza moral que podem figurar nos fastos dos maiores povos da antigüidade sem desdourá-los.",
+   "author": "Franklin Távora",
+   "work": "O cabeleira, capítulo 1",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Franklin_T%C3%A1vora",
+   "language": "pt"
+  },
+  {
+   "text": "Dei o nome de Primeiros Cantos às poesias que agora publico, porque espero que não serão as últimas.",
+   "author": "Gonçalves Dias",
+   "work": "Primeiros cantos, prólogo (1846)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Gon%C3%A7alves_Dias",
+   "language": "pt"
+  },
+  {
+   "text": "Gigante orgulhoso, de fero semblante, Num leito de pedra lá jaz a dormir! Em duro granito repousa o gigante, Que os raios somente puderam fundir.",
+   "author": "Gonçalves Dias",
+   "work": "O gigante de pedra (poema)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Gon%C3%A7alves_Dias",
+   "language": "pt"
+  },
+  {
+   "text": "Resolvi estabelecer-me aqui na minha terra, município de Viçosa, Alagoas, e logo planeei adquirir a propriedade São Bernardo, onde trabalhei, no eito, com salário de cinco tostões.",
+   "author": "Graciliano Ramos",
+   "work": "São Bernardo, capítulo 6",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Graciliano_Ramos",
+   "language": "pt"
+  },
+  {
+   "text": "Escolher marido por dinheiro. Que miséria! Não há pior espécie de prostituição.",
+   "author": "Graciliano Ramos",
+   "work": "Angústia, capítulo 17",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Graciliano_Ramos",
+   "language": "pt"
+  },
+  {
+   "text": "Porém, se acaba o Sol, por que nascia? Se é tão formosa a Luz, por que não dura?",
+   "author": "Gregório de Matos",
+   "work": "Obras, vol. 2 (1929)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Greg%C3%B3rio_de_Matos",
+   "language": "pt"
+  },
+  {
+   "text": "Ser alegre é ser forte: a força é uma alavanca.",
+   "author": "Guerra Junqueiro",
+   "work": "A morte de D. João",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Guerra_Junqueiro",
+   "language": "pt"
+  },
+  {
+   "text": "Em tudo o que alvorece há um sorriso de esperança.",
+   "author": "Guerra Junqueiro",
+   "work": "Poesias dispersas",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Guerra_Junqueiro",
+   "language": "pt"
+  },
+  {
+   "text": "O filósofo observa e medita. É um espelho que pensa.",
+   "author": "Guerra Junqueiro",
+   "work": "Prosas dispersas",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Guerra_Junqueiro",
+   "language": "pt"
+  },
+  {
+   "text": "Entre as senhoras há um crime que não se perdoa; é o crime da superioridade aclamada e feliz.",
+   "author": "Joaquim Manuel de Macedo",
+   "work": "citado em Dicionário de pensamentos da língua portuguesa (Pându, 1962)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Joaquim_Manuel_de_Macedo",
+   "language": "pt"
+  },
+  {
+   "text": "O verso é a mais nobre forma do pensamento",
+   "author": "Joaquim Nabuco",
+   "work": "Minha formação (1900), capítulo VIII",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Joaquim_Nabuco",
+   "language": "pt"
+  },
+  {
+   "text": "A comunicação mata a saudade.",
+   "author": "Joaquim Nabuco",
+   "work": "Obras completas, vol. 13 (correspondência)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Joaquim_Nabuco",
+   "language": "pt"
+  },
+  {
+   "text": "Em nossa história não haverá nunca Inferno, nem sequer Purgatório.",
+   "author": "Joaquim Nabuco",
+   "work": "Minha formação (1900), prefácio",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Joaquim_Nabuco",
+   "language": "pt"
+  },
+  {
+   "text": "Legisladores, não temais os urros do sórdido interesse; cumpre progredir sem pavor na carreira da justiça e da regeneração política; mas, todavia, cumpre que sejamos precavidos e prudentes.",
+   "author": "José Bonifácio",
+   "work": "Representação à Assembleia Geral Constituinte sobre a escravatura (1825)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Jos%C3%A9_Bonif%C3%A1cio_de_Andrada_e_Silva",
+   "language": "pt"
+  },
+  {
+   "text": "Todos os que conhecem por estudo a grande influência dos bosques e arvoredos na economia geral da natureza sabem que os países que perderam suas matas estão quase de todo estéreis e sem gente.",
+   "author": "José Bonifácio",
+   "work": "Memória sobre a necessidade e utilidades do plantio de novos bosques em Portugal (1815)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Jos%C3%A9_Bonif%C3%A1cio_de_Andrada_e_Silva",
+   "language": "pt"
+  },
+  {
+   "text": "Para eles esse sol era a imagem de sua vida; o ocaso era a sua hora derradeira: e as sombras da eternidade se estendiam já como as sombras da noite\". (Cap. IV, IX)",
+   "author": "José de Alencar",
+   "work": "O guarani, capítulos IV e IX",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Jos%C3%A9_de_Alencar",
+   "language": "pt"
+  },
+  {
+   "text": "É na idade da ambição que se prova a têmpera dos homens.",
+   "author": "José de Alencar",
+   "work": "Guerra dos mascates, capítulo III",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Jos%C3%A9_de_Alencar",
+   "language": "pt"
+  },
+  {
+   "text": "E desse modo ele ia levando a vida, metade na repartição, sem ser compreendido, a outra metade em casa, também sem ser compreendido.",
+   "author": "Lima Barreto",
+   "work": "Triste fim de Policarpo Quaresma",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Lima_Barreto_%28escritor%29",
+   "language": "pt"
+  },
+  {
+   "text": "Não somos nada nesta vida.",
+   "author": "Lima Barreto",
+   "work": "Clara dos Anjos",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Lima_Barreto_%28escritor%29",
+   "language": "pt"
+  },
+  {
+   "text": "O Brasil não tem povo, tem público.",
+   "author": "Lima Barreto",
+   "work": "citado em O império do grotesco (Sodré & Paiva)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Lima_Barreto_%28escritor%29",
+   "language": "pt"
+  },
+  {
+   "text": "A escravidão é uma espécie de lepra social: tem sido muitas vezes abolida pelos legisladores e restaurada pela educação sob aspectos diversos.",
+   "author": "Luís Gama",
+   "work": "O Polichinelo, n.º 15 (1876)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Luiz_Gama",
+   "language": "pt"
+  },
+  {
+   "text": "Uma lei é um monumento social, é uma página de história, uma lição de etnografia, uma razão de estado.",
+   "author": "Luís Gama",
+   "work": "Carta a Ferreira de Menezes, Gazeta da Tarde, 7 de janeiro de 1881",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Luiz_Gama",
+   "language": "pt"
+  },
+  {
+   "text": "Faze-te o apóstolo do ensino, desde já. Combate com ardor o trono, a indigência e a ignorância.",
+   "author": "Luís Gama",
+   "work": "Carta a seu filho, 23 de setembro de 1870",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Luiz_Gama",
+   "language": "pt"
+  },
+  {
+   "text": "Mudam-se os tempos, mudam-se as vontades, Muda-se o ser, muda-se a confiança; Todo o mundo é composto de mudança, Tomando sempre novas qualidades.",
+   "author": "Luís de Camões",
+   "work": "Mudam-se os tempos, mudam-se as vontades (soneto)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Lu%C3%ADs_Vaz_de_Cam%C3%B5es",
+   "language": "pt"
+  },
+  {
+   "text": "Amor é fogo que arde sem se ver; É ferida que dói e não se sente; É um contentamento descontente; É dor que desatina sem doer.",
+   "author": "Luís de Camões",
+   "work": "Amor é fogo que arde sem se ver (soneto)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Lu%C3%ADs_Vaz_de_Cam%C3%B5es",
+   "language": "pt"
+  },
+  {
+   "text": "Transforma-se o amador na coisa amada Por virtude de muito imaginar, Não tenho, logo, mais que desejar, Pois em mim tenho a parte desejada.",
+   "author": "Luís de Camões",
+   "work": "Transforma-se o amador na coisa amada (soneto)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Lu%C3%ADs_Vaz_de_Cam%C3%B5es",
+   "language": "pt"
+  },
+  {
+   "text": "Cesse tudo o que a Musa antiga canta, Que outro valor mais alto se alevanta.",
+   "author": "Luís de Camões",
+   "work": "Os Lusíadas, canto I",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Lu%C3%ADs_Vaz_de_Cam%C3%B5es",
+   "language": "pt"
+  },
+  {
+   "text": "A inspiração é fugaz, violenta. Qualquer empecilho a perturba e mesmo emudece.",
+   "author": "Mário de Andrade",
+   "work": "Pauliceia desvairada (1922)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/M%C3%A1rio_de_Andrade",
+   "language": "pt"
+  },
+  {
+   "text": "O passado é lição para se meditar, não para reproduzir.",
+   "author": "Mário de Andrade",
+   "work": "Prefácio interessantíssimo, em Pauliceia desvairada (1922)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/M%C3%A1rio_de_Andrade",
+   "language": "pt"
+  },
+  {
+   "text": "A vida humana é que é alguma coisa a mais que ciências, artes e profissões. E é nessa vida que a liberdade tem um sentido, e o direito dos homens.",
+   "author": "Mário de Andrade",
+   "work": "O movimento modernista (1942)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/M%C3%A1rio_de_Andrade",
+   "language": "pt"
+  },
+  {
+   "text": "Sou todo incoerências. Vivo desolado, abatido, parado de energia, e admiro a vida, entanto como nunca ninguém a admirou!",
+   "author": "Mário de Sá-Carneiro",
+   "work": "A confissão de Lúcio",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/M%C3%A1rio_de_S%C3%A1-Carneiro",
+   "language": "pt"
+  },
+  {
+   "text": "Permaneci, mas já não me sou.",
+   "author": "Mário de Sá-Carneiro",
+   "work": "A confissão de Lúcio",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/M%C3%A1rio_de_S%C3%A1-Carneiro",
+   "language": "pt"
+  },
+  {
+   "text": "O coração humano é a região do inesperado.",
+   "author": "Machado de Assis",
+   "work": "Iaiá Garcia, capítulo II",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Machado_de_Assis",
+   "language": "pt"
+  },
+  {
+   "text": "A arte de viver consiste em tirar o maior bem do maior mal.",
+   "author": "Machado de Assis",
+   "work": "Iaiá Garcia, capítulo III",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Machado_de_Assis",
+   "language": "pt"
+  },
+  {
+   "text": "Matamos o tempo; o tempo nos enterra.",
+   "author": "Machado de Assis",
+   "work": "Memórias póstumas de Brás Cubas, capítulo CXIX",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Machado_de_Assis",
+   "language": "pt"
+  },
+  {
+   "text": "Ao vencido, ódio ou compaixão; ao vencedor, as batatas.",
+   "author": "Machado de Assis",
+   "work": "Quincas Borba, capítulo VI",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Machado_de_Assis",
+   "language": "pt"
+  },
+  {
+   "text": "O vento não se mexe, nem respira ; / Deixam de namorar-se os passarinhos, / Para me ouvir chorar ao som da lira.",
+   "author": "Bocage",
+   "work": "Soneto XXIX, em Rimas, tomo II",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Manuel_Maria_Barbosa_du_Bocage",
+   "language": "pt"
+  },
+  {
+   "text": "Triste quem ama, cego quem se fia.",
+   "author": "Bocage",
+   "work": "O livro dos sonetos",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Manuel_Maria_Barbosa_du_Bocage",
+   "language": "pt"
+  },
+  {
+   "text": "O que é este mundo? Um pélago de enganos e traições, um escolho em que naufragam a felicidade e as doces ilusões da vida.",
+   "author": "Martins Pena",
+   "work": "O noviço, ato I, cena II",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Martins_Pena",
+   "language": "pt"
+  },
+  {
+   "text": "Não sabe o senhor meu filho que quem casa quer casa...",
+   "author": "Martins Pena",
+   "work": "Quem casa, quer casa, cena I",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Martins_Pena",
+   "language": "pt"
+  },
+  {
+   "text": "De escrever para marmanjos já me enjoei. Bichos sem graça. Mas para crianças um livro é todo um mundo.",
+   "author": "Monteiro Lobato",
+   "work": "A barca de Gleyre (correspondência com Godofredo Rangel)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Monteiro_Lobato",
+   "language": "pt"
+  },
+  {
+   "text": "O segredo do livro é este: interpretar fielmente um sentimento vago, indefinível, mas geral.",
+   "author": "Monteiro Lobato",
+   "work": "citado em Lobato letrador: 2.º passo (Zöler, 2018)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Monteiro_Lobato",
+   "language": "pt"
+  },
+  {
+   "text": "Durante a revisão os erros se escondem, fazem-se positivamente invisíveis, mas assim que o livro sai, tornam-se visibilíssimos, verdadeiros sacis a nos botar a língua em todas as páginas.",
+   "author": "Monteiro Lobato",
+   "work": "Revista do Serviço Público, vol. 12, n.º 4 (1949)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Monteiro_Lobato",
+   "language": "pt"
+  },
+  {
+   "text": "Certamente Deus criou as mulheres para um melhor fim, que para trabalhar em vão toda sua vida.",
+   "author": "Nísia Floresta",
+   "work": "Direitos das mulheres e injustiça dos homens (1832)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/N%C3%ADsia_Floresta",
+   "language": "pt"
+  },
+  {
+   "text": "As dores morais do negro passam despercebidas nas habitações do branco.",
+   "author": "Nísia Floresta",
+   "work": "Páginas de uma vida obscura (1855)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/N%C3%ADsia_Floresta",
+   "language": "pt"
+  },
+  {
+   "text": "A esperança de que, nas gerações futuras do Brasil, ela [a mulher] assumirá a posição que lhe compete nos pode somente consolar de sua sorte presente.",
+   "author": "Nísia Floresta",
+   "work": "Opúsculo humanitário (1853)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/N%C3%ADsia_Floresta",
+   "language": "pt"
+  },
+  {
+   "text": "O único meio de criar homens livres é educá-los, outro modo ainda não se inventou, e com certeza nunca se inventará.",
+   "author": "Olavo Bilac",
+   "work": "Obra reunida (Nova Aguilar, 1996)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Olavo_Bilac",
+   "language": "pt"
+  },
+  {
+   "text": "Já repararam como se queixam de falta de tempo as pessoas que nada fazem?",
+   "author": "Olavo Bilac",
+   "work": "Vossa insolência: crônicas",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Olavo_Bilac",
+   "language": "pt"
+  },
+  {
+   "text": "Não sei de glória mais alta do que a glória de quem ama!",
+   "author": "Olavo Bilac",
+   "work": "Velha página, em Poesias (1904)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Olavo_Bilac",
+   "language": "pt"
+  },
+  {
+   "text": "Aprendi com meu filho de dez anos / Que a poesia é a descoberta / Das coisas que eu nunca vi.",
+   "author": "Oswald de Andrade",
+   "work": "3 de maio, em Pau Brasil (1925)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Oswald_de_Andrade",
+   "language": "pt"
+  },
+  {
+   "text": "Só a Antropofagia nos une. Socialmente. Economicamente. Filosoficamente.",
+   "author": "Oswald de Andrade",
+   "work": "Manifesto antropófago, Revista de Antropofagia (1928)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Oswald_de_Andrade",
+   "language": "pt"
+  },
+  {
+   "text": "Antes dos portugueses descobrirem o Brasil, o Brasil tinha descoberto a felicidade.",
+   "author": "Oswald de Andrade",
+   "work": "Manifesto antropófago, Revista de Antropofagia (1928)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Oswald_de_Andrade",
+   "language": "pt"
+  },
+  {
+   "text": "A alegria é a prova dos nove.",
+   "author": "Oswald de Andrade",
+   "work": "Manifesto antropófago, Revista de Antropofagia (1928)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Oswald_de_Andrade",
+   "language": "pt"
+  },
+  {
+   "text": "Não esmorecer para não desmerecer.",
+   "author": "Oswaldo Cruz",
+   "work": "lema citado pelo Instituto Oswaldo Cruz (Fiocruz)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Oswaldo_Cruz",
+   "language": "pt"
+  },
+  {
+   "text": "Corte-se até a verba para a alimentação. Mas não se sacrifique a biblioteca.",
+   "author": "Oswaldo Cruz",
+   "work": "citado em História da Biblioteca de Manguinhos (Fiocruz)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Oswaldo_Cruz",
+   "language": "pt"
+  },
+  {
+   "text": "É preciso que nos conformemos com os ditames da natureza.",
+   "author": "Oswaldo Cruz",
+   "work": "Últimas vontades, em Vida e obra de Oswaldo Cruz (Fraga)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Oswaldo_Cruz",
+   "language": "pt"
+  },
+  {
+   "text": "Penso ter sido intimamente cristão e suponho que o cristianismo, na sua pureza de origem, é ainda um ideal afastado da humanidade nos tempos que correm.",
+   "author": "Quintino Bocaiúva",
+   "work": "Testamento, citado na Revista da Academia Brasileira de Letras",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Quintino_Bocai%C3%BAva",
+   "language": "pt"
+  },
+  {
+   "text": "A regra da igualdade não consiste senão em quinhoar desigualmente aos desiguais, na medida em que se desigualam.",
+   "author": "Rui Barbosa",
+   "work": "Oração aos moços (1921)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Ruy_Barbosa",
+   "language": "pt"
+  },
+  {
+   "text": "Justiça atrasada não é justiça, senão injustiça qualificada e manifesta.",
+   "author": "Rui Barbosa",
+   "work": "Oração aos moços (1921)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Ruy_Barbosa",
+   "language": "pt"
+  },
+  {
+   "text": "A liberdade não é um luxo dos tempos de bonança; é, sobretudo, o maior elemento de estabilidade das instituições.",
+   "author": "Rui Barbosa",
+   "work": "Obras completas (1942)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Ruy_Barbosa",
+   "language": "pt"
+  },
+  {
+   "text": "Não é possível estar dentro da civilização e fora da arte.",
+   "author": "Rui Barbosa",
+   "work": "O desenho e a arte industrial, em Obras completas, vol. IX (1882)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Ruy_Barbosa",
+   "language": "pt"
+  },
+  {
+   "text": "As primeiras lições que recebi de aeronáutica foram-me dadas pelo nosso grande visionário: Júlio Verne.",
+   "author": "Alberto Santos Dumont",
+   "work": "O que eu vi, o que nós veremos (1918)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Santos_Dumont",
+   "language": "pt"
+  },
+  {
+   "text": "Haverá hoje, talvez, quem ridicularize minhas predições sobre o futuro comercial dos aeroplanos. Quem viver, porém, verá.",
+   "author": "Alberto Santos Dumont",
+   "work": "O que eu vi, o que nós veremos (1918)",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Santos_Dumont",
+   "language": "pt"
+  },
+  {
+   "text": "A dor floresce um ramo e faz brotar um verso.",
+   "author": "Teixeira de Pascoaes",
+   "work": "Dor, em Para a luz",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Teixeira_de_Pascoaes",
+   "language": "pt"
+  },
+  {
+   "text": "Só os olhos que choram sabem ver.",
+   "author": "Teixeira de Pascoaes",
+   "work": "Divina tragédia, em Vida etérea",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Teixeira_de_Pascoaes",
+   "language": "pt"
+  },
+  {
+   "text": "O luar é a luz do sol vestida de humildade.",
+   "author": "Teixeira de Pascoaes",
+   "work": "Pensamentos, VIII, em Vida etérea",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Teixeira_de_Pascoaes",
+   "language": "pt"
+  },
+  {
+   "text": "Sobre as nossas cabeças, Sem que o possam deter, o tempo corre; E para nós o tempo que se passa Também, Marília, morre.",
+   "author": "Tomás Antônio Gonzaga",
+   "work": "Marília de Dirceu, parte I, lira XIV",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Tom%C3%A1s_Ant%C3%B3nio_Gonzaga",
+   "language": "pt"
+  },
+  {
+   "text": "Que belezas, Marília, floresceram De quem nem sequer temos a memória! Só podem conservar um nome eterno Os versos ou a história.",
+   "author": "Tomás Antônio Gonzaga",
+   "work": "Marília de Dirceu, parte I, lira XXII",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Tom%C3%A1s_Ant%C3%B3nio_Gonzaga",
+   "language": "pt"
+  },
+  {
+   "text": "Há de, Marília, mudar-se Do destino a inclemência; Tenho por mim a inocência, Tenho por mim a razão. Muda-se a sorte de tudo; Só a minha sorte não?",
+   "author": "Tomás Antônio Gonzaga",
+   "work": "Marília de Dirceu, parte II, lira III",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/Tom%C3%A1s_Ant%C3%B3nio_Gonzaga",
+   "language": "pt"
+  },
+  {
+   "text": "Pensamento de mãe é como o incenso Que os anjos do Senhor beijam passando.",
+   "author": "Álvares de Azevedo",
+   "work": "Poesias completas",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/%C3%81lvares_de_Azevedo",
+   "language": "pt"
+  },
+  {
+   "text": "Não há melhor túmulo para a dor do que uma taça cheia de vinho ou uns olhos negros cheios de languidez.",
+   "author": "Álvares de Azevedo",
+   "work": "Macário",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/%C3%81lvares_de_Azevedo",
+   "language": "pt"
+  },
+  {
+   "text": "Vais ler uma página da vida; cheia de sangue e de vinho...",
+   "author": "Álvares de Azevedo",
+   "work": "Macário",
+   "sourceUrl": "https://pt.wikiquote.org/wiki/%C3%81lvares_de_Azevedo",
+   "language": "pt"
+  },
+  {
+   "text": "All human power is a compound of time and patience.",
+   "author": "Honoré de Balzac",
+   "work": "Eugénie Grandet (1833)",
+   "sourceUrl": "https://en.wikiquote.org/wiki/Honor%C3%A9_de_Balzac",
+   "language": "en"
+  },
+  {
+   "text": "Hope springs eternal in the human breast: Man never is, but always to be blest. The soul, uneasy and confined from home, Rests and expatiates in a life to come.",
+   "author": "Alexander Pope",
+   "work": "Essay on Man. Epistle i. Line 95.",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/27889",
+   "language": "en"
+  },
+  {
+   "text": "If there were no God, it would be necessary to invent him.",
+   "author": "Francis M. Voltaire",
+   "work": "Epître à l'Auteur du Livre des Trois Imposteurs. cxi.",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/27889",
+   "language": "en"
+  },
+  {
+   "text": "Man is but a reed, the weakest in nature, but he is a thinking reed.",
+   "author": "Blaise Pascal",
+   "work": "Thoughts. Chap. ii. 10.",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/27889",
+   "language": "en"
+  },
+  {
+   "text": "All hope abandon, ye who enter here.",
+   "author": "Dante",
+   "work": "Hell. Canto iii. Line 9.",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/27889",
+   "language": "en"
+  },
+  {
+   "text": "Against stupidity the very gods Themselves contend in vain.",
+   "author": "Schiller",
+   "work": "The Maid of Orleans. Act iii. Sc. 6.",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/27889",
+   "language": "en"
+  },
+  {
+   "text": "No pleasure is comparable to the standing upon the vantage-ground of truth.",
+   "author": "Francis Bacon",
+   "work": "Of Truth.",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/27889",
+   "language": "en"
+  },
+  {
+   "text": "For fools rush in where angels fear to tread.",
+   "author": "Alexander Pope",
+   "work": "Essay on Criticism. Part iii. Line 66.",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/27889",
+   "language": "en"
+  },
+  {
+   "text": "God made the country, and man made the town.",
+   "author": "William Cowper",
+   "work": "The Task. Book i. The Sofa. Line 749.",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/27889",
+   "language": "en"
+  },
+  {
+   "text": "Know then thyself, presume not God to scan; The proper study of mankind is man.",
+   "author": "Alexander Pope",
+   "work": "Essay on Man. Epistle ii. Line 1.",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/27889",
+   "language": "en"
+  },
+  {
+   "text": "How sleep the brave who sink to rest By all their country's wishes bless'd!",
+   "author": "William Collins",
+   "work": "Ode written in the year 1746.",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/27889",
+   "language": "en"
+  },
+  {
+   "text": "Knowledge is power.--Nam et ipsa scientia potestas est.",
+   "author": "Francis Bacon",
+   "work": "Meditationes Sacræ. De Hæresibus.",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/27889",
+   "language": "en"
+  },
+  {
+   "text": "A little learning is a dangerous thing; Drink deep, or taste not the Pierian spring: There shallow draughts intoxicate the brain, And drinking largely sobers us again.",
+   "author": "Alexander Pope",
+   "work": "Essay on Criticism. Part ii. Line 15.",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/27889",
+   "language": "en"
+  },
+  {
+   "text": "This mournful truth is ev'rywhere confess'd,-- Slow rises worth by poverty depress'd.",
+   "author": "Samuel Johnson",
+   "work": "London. Line 176.",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/27889",
+   "language": "en"
+  }
+ ]
+}

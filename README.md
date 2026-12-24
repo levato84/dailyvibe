@@ -42,6 +42,9 @@ js/favorites.js       salvos com coração (localStorage) + resumo mensal/anual
 js/spotify.js         OAuth PKCE, leitura paginada da playlist, player
 js/app.js             ligação da interface
 data/places.json      365 destinos curados e verificados (um para cada dia do ano)
+data/tracks-public.json  IDs/títulos/artistas da playlist principal (embed público)
+data/quotes-public.json  380 citações de domínio público (Quote of the day do visitante)
+data/track-context.json  dossiê curado "Por trás da faixa", chaveado por trackId
 docs/algoritmo-diario.md  especificação para site/Space/Feed concordarem
 vercel.json           configuração de hospedagem estática
 ```
@@ -79,8 +82,15 @@ IndexedDB), sem sincronização entre aparelhos, e podem ser apagados em
   incorporação ou autorização conhecida para republicar os verbetes; o site
   `thedictionaryofobscuresorrows.com` é um **tributo independente, não
   oficial**, e é rotulado assim na interface.
-- Sem importação, o cartão mostra o estado vazio honesto, com link para
-  explorar verbetes nesse site de tributo. Nenhum verbete fictício é exibido.
+- Sem importação, o cartão vira **Quote of the day**: uma citação de domínio
+  público de `data/quotes-public.json` (380 citações verificadas de autores
+  mortos há 70+ anos, com obra e link de fonte — Wikiquote/Project
+  Gutenberg, incluindo Bartlett, *Familiar Quotations*), sorteada pelo mesmo
+  algoritmo determinístico (salt `quote`, janela de 30 dias), igual para
+  todos os visitantes e estável no dia em America/Sao_Paulo. Quote não tem
+  coração: favoritos de verbete continuam só para o verbete importado. O
+  convite para importar o PDF e ver o verbete completo fica discreto no
+  cartão. Nenhum verbete fictício é exibido.
 - O verbete, quando aparece completo, é sempre no **formato original**:
   termo, classe gramatical (ex.: `v. intr.`), definição integral e nota
   final de etimologia/pronúncia — sem paráfrase, sem truncar, sem campos
@@ -138,6 +148,71 @@ IndexedDB), sem sincronização entre aparelhos, e podem ser apagados em
   do player é o comportamento esperado desse modo, mas só deve ser dada como
   certa após esse teste real.
 
+### Compartilhar com visitantes (player embed público)
+
+Quem abre o site **sem conectar conta** ouve a faixa do dia pelo **player
+embed oficial do Spotify** (`open.spotify.com/embed/track/{id}`): prévia de
+30 segundos sem login, ou a faixa inteira se a pessoa estiver logada no
+Spotify naquele navegador. A faixa é a mesma para todo mundo no dia: sai de
+`data/tracks-public.json` — lista pública de referência com apenas IDs,
+títulos e artistas das 679 faixas da playlist principal, na mesma ordem e
+com a mesma deduplicação — pelo mesmo algoritmo determinístico
+(`spotify:<playlistId>`, janela de 365 dias). Nenhum token nem dado de conta
+vai nessa lista. Ao atualizar a playlist principal, regenere esse arquivo
+para o sorteio dos visitantes continuar batendo com o da conta conectada.
+
+Para outras pessoas usarem o **player completo com as próprias contas**
+(Premium), adicione os e-mails delas em *Settings → User Management* do seu
+app no Spotify for Developers: em development mode a allowlist aceita **até
+5 usuários** no total. Acima disso, o caminho é o embed público acima — a
+cota estendida do Spotify é só para empresas com centenas de milhares de
+usuários mensais. Visitantes também podem conectar com um Client ID próprio
+nas Configurações, se tiverem app deles.
+
+### Por trás da faixa (contexto curado da música do dia)
+
+Sob o player, o botão **“Por trás da faixa”** expande um dossiê curto da
+faixa do dia: chips de ano/álbum, uma **leitura da faixa** (resumo original
+em pt-BR do tema ou da história, sem reproduzir letra), picos de **charts**,
+**prêmios e recordes** e aparições **na tela** (filme, série ou jogo). Vale
+para visitante (embed) e para conta conectada.
+
+Os dados vivem em `data/track-context.json`, chaveados pelo `trackId` do
+Spotify, com campos todos opcionais:
+
+```json
+{
+  "tracks": {
+    "<trackId>": {
+      "releaseYear": 1997,
+      "album": "Nome do álbum",
+      "meaningPt": "Resumo original curto, rotulado como leitura.",
+      "meaningSourceUrl": "https://…",
+      "charts": [{ "label": "Billboard Hot 100", "peak": 42, "sourceUrl": "https://…" }],
+      "awards": [{ "label": "…", "sourceUrl": "https://…" }],
+      "records": [{ "label": "…", "sourceUrl": "https://…" }],
+      "screen": [{ "title": "…", "kind": "filme", "note": "…", "sourceUrl": "https://…" }]
+    }
+  }
+}
+```
+
+**Regra dura de fontes:** nada inventado. Campo sem fonte verificável fica
+ausente do JSON e não aparece na interface; cada item de charts/prêmios/
+recordes/trilha carrega o próprio `sourceUrl`, e a leitura aponta para a
+fonte que a sustenta (entrevista, Songfacts, Genius, Wikipedia). Ano/álbum
+vêm de metadados públicos verificáveis (Spotify, MusicBrainz, Wikipedia/
+Wikidata). Faixa sem entrada no arquivo mostra “Contexto ainda não curado
+para esta faixa”, sem quebrar o cartão.
+
+**Cobertura:** a curadoria inicial cobre as faixas do sorteio de
+24/12/2026 a 22/01/2027 (30 dias) — não as 679 da playlist. Para estender,
+calcule as próximas faixas do sorteio determinístico (ver
+`docs/algoritmo-diario.md`; o sorteio em si não muda), pesquise cada uma com
+as regras acima e acrescente a entrada ao JSON. O service worker trata o
+arquivo como network-first, então a atualização entra no ar junto com a
+republicação, sem prender o visitante numa cópia antiga.
+
 ### Configurar o Spotify (depois de publicar)
 
 1. Publique o site (abaixo) e anote a URL final.
@@ -146,12 +221,17 @@ IndexedDB), sem sincronização entre aparelhos, e podem ser apagados em
    do Daily Vibe — a mesma que o painel de Configurações do site mostra
    (origem + caminho, sem parâmetros). Não existe redirect URI válida antes
    da publicação; nunca use domínio de terceiros.
-3. Copie o **Client ID** do app (não é senha; nunca cole o Client Secret em
-   site nenhum) e cole em **Configurações → Spotify** no Daily Vibe.
-4. Clique em **Conectar Spotify** e autorize. Confira se a faixa do dia toca
+3. Em *Settings → User Management* do app, adicione o **seu próprio e-mail**
+   do Spotify: em development mode a allowlist é obrigatória, inclusive para
+   o dono do app — sem isso a API responde HTTP 403.
+4. Copie o **Client ID** do app (não é senha; nunca cole o Client Secret em
+   site nenhum) e cole em **Configurações → Spotify** no Daily Vibe. A
+   playlist precisa ser sua ou colaborativa: desde fev/2026 a API só devolve
+   o conteúdo dessas playlists (endpoint `/playlists/{id}/items`).
+5. Clique em **Conectar Spotify** e autorize. Confira se a faixa do dia toca
    e se, ao terminar, a sequência da playlist continua. Se algo falhar, o
    botão “Continuar no Spotify” é o caminho garantido.
-5. Requisitos atuais de acesso de desenvolvedor podem mudar (apps novos têm
+6. Requisitos atuais de acesso de desenvolvedor podem mudar (apps novos têm
    limites de usuários de teste); confira o painel do Spotify. Ter Premium
    não garante sozinho todos os recursos da API.
 

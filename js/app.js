@@ -48,6 +48,8 @@ function syncHearts() {
     entryBtn.setAttribute('aria-label', saved ? `Remover verbete ${currentEntry.term} dos salvos` : `Salvar verbete ${currentEntry.term}`);
     entryBtn.title = saved ? 'Salvo — toque para remover' : 'Salvar verbete';
     entryBtn.querySelector('span').textContent = saved ? '♥' : '♡';
+  } else {
+    entryBtn.hidden = true; // sem verbete importado (Quote of the day), sem coração
   }
   $('favorites-status').textContent =
     `${favs.places.length} lugar(es) e ${favs.entries.length} verbete(s) salvo(s) neste navegador.`;
@@ -114,6 +116,48 @@ async function renderPlace() {
   }
 }
 
+// ---------- Quote of the day (só para quem não importou verbetes) ----------
+// Visitante sem acervo local vê uma citação de domínio público verificada
+// (data/quotes-public.json), sorteada pelo mesmo algoritmo determinístico
+// (salt 'quote', janela de 30 dias) — igual para todos, estável no dia em
+// America/Sao_Paulo. Sem coração: favoritos de verbete são só do verbete
+// importado. Quem importou o PDF continua vendo o verbete completo.
+let quotesCache = null;
+async function renderQuote() {
+  try {
+    if (!quotesCache) {
+      const res = await fetch('data/quotes-public.json');
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      quotesCache = Array.isArray(data) ? data : data.quotes;
+    }
+    const quote = pickForDay(quotesCache, dateKey, 'quote', 30);
+    if (!quote) return; // mantém o estado vazio honesto do HTML
+    currentEntry = null;
+    document.querySelector('.entry-card').classList.add('quote-mode');
+    $('entry-eyebrow').textContent = 'Quote of the day';
+    $('entry-tag').textContent = 'Domínio público';
+    $('entry-title').textContent = `“${quote.text}”`;
+    $('entry-text').innerHTML = '';
+    const author = document.createElement('span');
+    author.className = 'quote-author'; author.textContent = quote.author;
+    $('entry-text').append(author, document.createTextNode(quote.work ? ` — ${quote.work}` : ''));
+    $('entry-note').textContent = '';
+    const src = $('quote-source');
+    src.innerHTML = '';
+    const link = document.createElement('a');
+    link.href = quote.sourceUrl; link.target = '_blank'; link.rel = 'noopener';
+    link.textContent = 'Ver citação na fonte';
+    src.append(link, document.createTextNode(` · ${quotesCache.length} citações de domínio público no acervo.`));
+    src.hidden = false;
+    $('entry-tribute').hidden = true;
+    $('entry-invite').hidden = false;
+    syncHearts();
+  } catch (e) {
+    // Sem o dataset, fica o estado vazio honesto do HTML (convite a importar).
+  }
+}
+
 // ---------- Verbete do dia (só do acervo local importado) ----------
 async function renderEntry() {
   try {
@@ -122,9 +166,15 @@ async function renderEntry() {
     $('entries-status').textContent = entries.length
       ? `${entries.length} verbete(s) guardado(s) neste navegador (IndexedDB, sem sincronização).`
       : 'Nenhum verbete guardado neste navegador ainda.';
-    if (!entries.length) { renderSaved(); return; } // mantém o estado vazio honesto do HTML
+    if (!entries.length) { currentEntry = null; syncHearts(); renderSaved(); await renderQuote(); return; }
     const entry = pickForDay(entries, dateKey, 'entry', 30);
     currentEntry = entry;
+    document.querySelector('.entry-card').classList.remove('quote-mode');
+    $('entry-eyebrow').textContent = 'Verbete do dia';
+    $('entry-tag').textContent = 'The Dictionary of Obscure Sorrows';
+    $('quote-source').hidden = true;
+    $('entry-tribute').hidden = false;
+    $('entry-invite').hidden = true;
     syncHearts(); renderSaved();
     $('entry-title').innerHTML = '';
     $('entry-title').append(document.createTextNode(entry.term));
@@ -146,21 +196,185 @@ function musicError(msg) {
   $('music-title').textContent = 'Música do dia indisponível';
   $('music-text').textContent = msg;
   $('spotify-status').textContent = msg;
+  hideTrackContext();
 }
+
+// "Por trás da faixa": dossiê curado da música do dia, em
+// data/track-context.json (chaveado por trackId). Regra dura: só entra
+// campo com fonte verificável linkada; campo sem fonte fica ausente do
+// JSON e não aparece aqui. Significado é leitura (resumo original em
+// pt-BR), nunca reprodução de letra. Faixa sem entrada mostra estado
+// honesto discreto, sem quebrar o cartão.
+let trackContextCache = null;
+function hideTrackContext() {
+  $('track-context-toggle').hidden = true;
+  $('track-context-toggle').setAttribute('aria-expanded', 'false');
+  $('track-context').hidden = true;
+  $('track-context').innerHTML = '';
+}
+$('track-context-toggle').addEventListener('click', () => {
+  const panel = $('track-context');
+  const open = panel.hidden;
+  panel.hidden = !open;
+  $('track-context-toggle').setAttribute('aria-expanded', String(open));
+});
+function safeSourceLink(url, text) {
+  if (!/^https?:\/\//i.test(url || '')) return null;
+  const a = document.createElement('a');
+  a.href = url;
+  a.target = '_blank';
+  a.rel = 'noopener';
+  a.className = 'track-source';
+  a.textContent = text;
+  return a;
+}
+function contextList(panel, title, items, formatItem) {
+  const valid = (Array.isArray(items) ? items : []).filter((it) => it && safeSourceLink(it.sourceUrl, ''));
+  if (!valid.length) return;
+  const h = document.createElement('h3');
+  h.textContent = title;
+  const ul = document.createElement('ul');
+  ul.className = 'track-list';
+  for (const item of valid) {
+    const li = document.createElement('li');
+    li.append(document.createTextNode(formatItem(item) + ' '));
+    li.append(safeSourceLink(item.sourceUrl, 'fonte'));
+    ul.append(li);
+  }
+  panel.append(h, ul);
+}
+async function renderTrackContext(trackId) {
+  const toggle = $('track-context-toggle');
+  const panel = $('track-context');
+  if (!trackId) { hideTrackContext(); return; }
+  try {
+    if (!trackContextCache) {
+      const res = await fetch('data/track-context.json');
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      trackContextCache = data.tracks || data || {};
+    }
+  } catch {
+    trackContextCache = {};
+  }
+  const ctx = trackContextCache[trackId];
+  panel.innerHTML = '';
+  toggle.hidden = false;
+  toggle.setAttribute('aria-expanded', 'false');
+  panel.hidden = true;
+  const hasContent = ctx && (ctx.releaseYear || ctx.album || ctx.meaningPt ||
+    ctx.charts?.length || ctx.awards?.length || ctx.records?.length || ctx.screen?.length);
+  if (!hasContent) {
+    const p = document.createElement('p');
+    p.className = 'track-context-empty';
+    p.textContent = 'Contexto ainda não curado para esta faixa.';
+    panel.append(p);
+    return;
+  }
+  const chips = [];
+  if (ctx.releaseYear) chips.push(String(ctx.releaseYear));
+  if (ctx.album) chips.push(ctx.album);
+  if (chips.length) {
+    const ul = document.createElement('ul');
+    ul.className = 'track-chips';
+    for (const chip of chips) {
+      const li = document.createElement('li');
+      li.textContent = chip;
+      ul.append(li);
+    }
+    panel.append(ul);
+  }
+  if (ctx.meaningPt) {
+    const h = document.createElement('h3');
+    h.textContent = 'Leitura da faixa';
+    const p = document.createElement('p');
+    p.className = 'track-meaning';
+    p.textContent = ctx.meaningPt;
+    panel.append(h, p);
+    const link = safeSourceLink(ctx.meaningSourceUrl, 'Fonte da leitura');
+    if (link) {
+      const src = document.createElement('p');
+      src.className = 'source-line';
+      src.append(link);
+      panel.append(src);
+    }
+  }
+  contextList(panel, 'Charts', ctx.charts,
+    (c) => `${c.label}: pico #${c.peak}`);
+  contextList(panel, 'Prêmios e recordes', [...(ctx.awards || []), ...(ctx.records || [])],
+    (a) => a.label);
+  contextList(panel, 'Na tela', ctx.screen,
+    (s) => `${s.title} (${s.kind})${s.note ? ` — ${s.note}` : ''}`);
+}
+
+// Player público para visitantes: sem OAuth, a faixa do dia sai da lista
+// pública de referência (data/tracks-public.json — só IDs, títulos e
+// artistas da playlist principal) com o MESMO algoritmo determinístico
+// (salt spotify:<playlistId>, janela de 365 dias), e toca no embed oficial
+// do Spotify. Visitante ouve a prévia, ou a faixa inteira se estiver
+// logado no Spotify no navegador. Conectar a conta (Premium) troca pelo
+// player completo, que segue a sequência da playlist.
+let publicTracksCache = null;
+async function renderPublicMusic(statusMsg) {
+  const mainPlaylistId = spotify.PLAYLISTS[0].id;
+  try {
+    if (!publicTracksCache) {
+      const res = await fetch('data/tracks-public.json');
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      publicTracksCache = data.tracks || [];
+    }
+    const track = pickForDay(publicTracksCache, dateKey, `spotify:${mainPlaylistId}`, 365);
+    if (!track) throw new Error('lista pública vazia');
+    $('player').hidden = true;
+    $('music-title').textContent = 'Música do dia';
+    $('music-text').textContent =
+      `${track.title} — ${track.artists}. Da playlist principal do Leandro (${publicTracksCache.length} faixas). ` +
+      'Ouça aqui pelo player público do Spotify: prévia sem login, faixa inteira se você estiver logado no Spotify neste navegador.';
+    const embed = $('spotify-embed');
+    embed.innerHTML = '';
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://open.spotify.com/embed/track/${encodeURIComponent(track.trackId)}`;
+    iframe.title = `Player do Spotify: ${track.title} — ${track.artists}`;
+    iframe.loading = 'lazy';
+    iframe.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
+    iframe.setAttribute('allowfullscreen', '');
+    embed.append(iframe);
+    embed.hidden = false;
+    $('music-connect-btn').hidden = false;
+    $('continue-spotify').href = track.spotifyUrl || `https://open.spotify.com/track/${track.trackId}`;
+    $('continue-spotify').textContent = 'Continuar no Spotify';
+    renderTrackContext(track.trackId);
+    if (statusMsg) $('spotify-status').textContent = statusMsg;
+    return true;
+  } catch (e) {
+    $('spotify-embed').hidden = true;
+    musicError(`Não foi possível carregar a faixa do dia (${e.message}).`);
+    return false;
+  }
+}
+
 async function renderMusic() {
   const playlistId = spotify.getPlaylistId();
   $('continue-spotify').href = `https://open.spotify.com/playlist/${playlistId}`;
-  if (!spotify.getClientId()) {
-    $('music-text').textContent = 'Falta o Client ID do seu app Spotify (Configurações). Sem ele, nenhuma faixa é inventada aqui.';
-    $('spotify-status').textContent = 'Sem Client ID configurado.';
-    return;
-  }
   if (!spotify.isConnected()) {
-    $('music-title').textContent = 'Spotify não conectado';
-    $('music-text').textContent = 'Conecte sua conta nas Configurações para sortear a faixa do dia da sua playlist.';
-    $('spotify-status').textContent = 'Client ID salvo; conta ainda não conectada.';
+    // Visitante (ou dono ainda sem conectar): embed público da faixa do dia.
+    // A lista pública é da playlist principal; se outra playlist estiver
+    // selecionada nas Configurações, o embed só volta ao conectar.
+    if (playlistId === spotify.PLAYLISTS[0].id) {
+      await renderPublicMusic(spotify.getClientId()
+        ? 'Client ID salvo; conta ainda não conectada. Visitantes ouvem pelo player público.'
+        : 'Sem conexão: visitantes ouvem pelo player público. Para o player completo, configure um Client ID e conecte sua conta Premium.');
+    } else {
+      $('spotify-embed').hidden = true;
+      hideTrackContext();
+      $('music-title').textContent = 'Spotify não conectado';
+      $('music-text').textContent = 'Conecte sua conta nas Configurações para sortear a faixa do dia da playlist selecionada. O player público cobre a playlist principal.';
+      $('spotify-status').textContent = 'Conta ainda não conectada.';
+    }
     return;
   }
+  $('spotify-embed').hidden = true;
   $('music-title').textContent = 'Buscando sua playlist…';
   $('music-text').textContent = 'Lendo as faixas (com paginação) para sortear a de hoje.';
   try {
@@ -185,8 +399,16 @@ async function renderMusic() {
     $('continue-spotify').href = dailyTrack.external_urls?.spotify ||
       `https://open.spotify.com/playlist/${playlistId}`;
     $('continue-spotify').textContent = 'Continuar no Spotify';
+    renderTrackContext(dailyTrack.id);
   } catch (e) {
-    musicError(e.message);
+    // Conta conectada mas API recusou (ex.: 403 de allowlist): se a playlist
+    // é a principal, o visitante ainda ouve a faixa do dia pelo embed
+    // público, com o erro explicado nas Configurações.
+    if (playlistId === spotify.PLAYLISTS[0].id && await renderPublicMusic(e.message)) {
+      $('music-text').textContent += ' (O player completo da conta conectada falhou; veja o detalhe nas Configurações.)';
+    } else {
+      musicError(e.message);
+    }
   }
 }
 async function ensurePlayer() {

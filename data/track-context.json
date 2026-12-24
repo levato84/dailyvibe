@@ -1,0 +1,373 @@
+{
+ "note": "Dossiê curado 'Por trás da faixa', chaveado por trackId. Só campos com fonte verificável linkada; campo sem fonte fica ausente e não aparece na interface. Significado é leitura (resumo original em pt-BR), sem reprodução de letra. Cobertura inicial: faixas do sorteio de 2026-12-24 a 2027-01-22 (30 dias), curadas em 2026-12-24.",
+ "tracks": {
+  "5ymOukTX19HNDGqRbsELce": {
+   "releaseYear": 2000,
+   "album": "We Have the Facts and We're Voting Yes"
+  },
+  "5icIdyBlKaRbhzPJU68xMu": {
+   "releaseYear": 2020,
+   "album": "SUPERBLOOM",
+   "meaningPt": "Escrita como um mantra pessoal por Mandy Lee, a faixa trata a felicidade como escolha ativa, não como algo que simplesmente acontece. Nasce no contexto da separação dela e do cuidado com depressão e ansiedade, virando um lembrete de esperança depois da dor.",
+   "meaningSourceUrl": "https://www.nylon.com/entertainment/misterwives-mandy-lee-superbloom-interview"
+  },
+  "6c6brFif6MTMSq0sVwgMAT": {
+   "releaseYear": 2025,
+   "album": "Dominguinho",
+   "awards": [
+    {
+     "label": "Álbum Dominguinho: Grammy Latino 2025 — Melhor Álbum de Música de Raízes em Língua Portuguesa",
+     "sourceUrl": "https://www.ubc.org.br/publicacoes/noticias/liniker-mais-premiada-grammy-latino-2025"
+    }
+   ]
+  },
+  "7lSd6AUpf0MrQy2t6vcUA1": {
+   "releaseYear": 2018,
+   "album": "The Broken Instrument",
+   "meaningPt": "Single de estreia do álbum, produzido por 9th Wonder, é uma faixa otimista sobre perceber as coisas bonitas que a vida oferece. A leitura divulgada no lançamento é de convite à autodescoberta e a uma aventura sem medo.",
+   "meaningSourceUrl": "https://ratedrnb.com/2018/05/roc-nation-artist-victory-shares-new-single-open-your-eyes/"
+  },
+  "7eeg1G22Q386Zigie8qrpN": {
+   "releaseYear": 2015,
+   "album": "Revolve",
+   "charts": [
+    {
+     "label": "UK Singles Chart",
+     "peak": 134,
+     "sourceUrl": "https://en.wikipedia.org/wiki/Revolve_(John_Newman_album)"
+    }
+   ],
+   "screen": [
+    {
+     "title": "FIFA 16",
+     "kind": "jogo",
+     "note": "Faixa da trilha sonora do jogo",
+     "sourceUrl": "https://www.nme.com/news/music/various-artists-770-1225971"
+    }
+   ]
+  },
+  "6YQYqDVVu774K0eFLiuKAo": {
+   "releaseYear": 2023,
+   "album": "The Love Still Held Me Near",
+   "meaningPt": "Dallas Green a descreve como uma canção brincalhona sobre os altos e baixos de um relacionamento longo. Ela confronta a ideia vendida na juventude de casamento e final feliz garantido: as pessoas mudam, a vida evolui, e o amor precisa atravessar isso.",
+   "meaningSourceUrl": "https://www.thelineofbestfit.com/news/city-and-colour-shares-new-single-f-cked-it-up"
+  },
+  "3V0nnQhqvbE3JmiDdnzQFQ": {
+   "releaseYear": 2019,
+   "album": "The End of Everything (EP)",
+   "meaningPt": "Balada folk reflexiva sobre o ciclo contínuo de um relacionamento tóxico, na leitura da Billboard citada pela Wikipedia. A versão em dueto com Leon Bridges saiu em novembro de 2019, meses depois do single original.",
+   "meaningSourceUrl": "https://en.wikipedia.org/wiki/July_(Noah_Cyrus_song)",
+   "charts": [
+    {
+     "label": "US Billboard Hot 100",
+     "peak": 85,
+     "sourceUrl": "https://en.wikipedia.org/wiki/July_(Noah_Cyrus_song)"
+    },
+    {
+     "label": "UK Singles (Official Charts)",
+     "peak": 66,
+     "sourceUrl": "https://en.wikipedia.org/wiki/July_(Noah_Cyrus_song)"
+    }
+   ],
+   "records": [
+    {
+     "label": "Certificação RIAA (EUA): 6× Platina",
+     "sourceUrl": "https://en.wikipedia.org/wiki/July_(Noah_Cyrus_song)"
+    },
+    {
+     "label": "Certificação Music Canada: Diamante",
+     "sourceUrl": "https://en.wikipedia.org/wiki/July_(Noah_Cyrus_song)"
+    }
+   ]
+  },
+  "42yUlhx59y7G7EmMx5hKc0": {
+   "releaseYear": 2003,
+   "album": "Ventura",
+   "meaningPt": "O título brinca com a expressão popular para morrer, e a canção é lida como a última conversa de dois amantes que decidem não se esconder mais. Fãs associam a história ao desabamento do Hotel Linda do Rosário, no Rio, em 2002, associação que a fonte apresenta como especulação, não confirmação da banda.",
+   "meaningSourceUrl": "https://pt.wikipedia.org/wiki/Conversa_de_Botas_Batidas"
+  },
+  "2LzOTLGAqF9IPkwHFiCysq": {
+   "releaseYear": 2023,
+   "album": "Messy",
+   "meaningPt": "Nasceu de uma brincadeira no estúdio sobre trocar a música por outra vida, imaginando ser florista e fazer buquês para alegrar as pessoas. Olivia Dean conta que a escreveu em cerca de uma hora, como uma fantasia leve sobre fazer algo completamente diferente.",
+   "meaningSourceUrl": "https://readdork.com/features/olivia-dean-cover-story-may-2023"
+  },
+  "31FE5PNTIS51l1OR8Jb2cy": {
+   "releaseYear": 2018,
+   "album": "Workin' on Lovin' (EP)"
+  },
+  "5UWwZ5lm5PKu6eKsHAGxOk": {
+   "releaseYear": 1997,
+   "album": "The Colour and the Shape",
+   "meaningPt": "É uma canção de amor nascida de um romance de Dave Grohl em meio ao fim do casamento anterior. O tema é uma conexão tão intensa, física e espiritual, que duas pessoas parecem harmonizar naturalmente.",
+   "meaningSourceUrl": "https://en.wikipedia.org/wiki/Everlong",
+   "charts": [
+    {
+     "label": "Billboard Alternative Songs (EUA)",
+     "peak": 3,
+     "sourceUrl": "https://en.wikipedia.org/wiki/Everlong"
+    },
+    {
+     "label": "Official Singles Chart (Reino Unido)",
+     "peak": 18,
+     "sourceUrl": "https://www.officialcharts.com/songs/foo-fighters-everlong/"
+    }
+   ],
+   "records": [
+    {
+     "label": "Primeira música do Foo Fighters a alcançar 1 bilhão de streams no Spotify, em 2023",
+     "sourceUrl": "https://www.loudersound.com/news/foo-sighters-everlong-one-billion-streams"
+    }
+   ],
+   "screen": [
+    {
+     "title": "Guitar Hero World Tour",
+     "kind": "jogo",
+     "note": "Faixa incluída na lista de músicas do jogo",
+     "sourceUrl": "https://www.exophase.com/7660/complete-guitar-hero-world-tour-set-list-unveiled/"
+    }
+   ]
+  },
+  "3oEahTLa8DOXmE1N1WRYzt": {
+   "releaseYear": 2015,
+   "meaningPt": "Single de estreia solo de Aston Merrygold, é um convite dançante para se soltar e se divertir. Em entrevista, o cantor descreveu a proposta como deixar-se levar, aproveitar e dançar.",
+   "meaningSourceUrl": "https://celebmix.com/exclusive-aston-merrygold-talks-get-stupid-solo-career-and-more/",
+   "charts": [
+    {
+     "label": "ARIA Charts (Austrália)",
+     "peak": 10,
+     "sourceUrl": "https://en.wikipedia.org/wiki/Get_Stupid_(song)"
+    },
+    {
+     "label": "UK Singles (Official Charts)",
+     "peak": 28,
+     "sourceUrl": "https://en.wikipedia.org/wiki/Get_Stupid_(song)"
+    }
+   ],
+   "records": [
+    {
+     "label": "Certificado de platina na Austrália (ARIA)",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Get_Stupid_(song)"
+    }
+   ]
+  },
+  "5JWPUEov2wlX7c0jhYZpeB": {
+   "releaseYear": 2020,
+   "album": "The Slow Rush",
+   "meaningPt": "Kevin Parker examina a nostalgia e a passagem do tempo, mostrando como as memórias mudam e até lembranças ruins podem parecer boas com distância. É um alerta contra ficar preso ao passado.",
+   "meaningSourceUrl": "https://en.wikipedia.org/wiki/Lost_in_Yesterday",
+   "charts": [
+    {
+     "label": "Billboard Adult Alternative Songs (EUA)",
+     "peak": 1,
+     "sourceUrl": "https://en.wikipedia.org/wiki/Lost_in_Yesterday"
+    },
+    {
+     "label": "UK Singles Chart",
+     "peak": 89,
+     "sourceUrl": "https://en.wikipedia.org/wiki/Lost_in_Yesterday"
+    }
+   ],
+   "awards": [
+    {
+     "label": "Indicada a Song of the Year e Most Performed Alternate Work no APRA Music Awards de 2021",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Lost_in_Yesterday"
+    }
+   ],
+   "records": [
+    {
+     "label": "Quinto lugar no Triple J Hottest 100 de 2020",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Lost_in_Yesterday"
+    }
+   ]
+  },
+  "39Jqb24ljgzO36UnbNq4jE": {
+   "releaseYear": 2021,
+   "meaningPt": "Yoji descreve a faixa como uma celebração clássica e soul do amor e da paixão pela vida. A inspiração vem de suas experiências de amor verdadeiro, em clima nostálgico de romance duradouro.",
+   "meaningSourceUrl": "https://conversationsabouther.net/soulful-pop-singer-and-pianist-yoji-reveals-new-single-old-fashioned-music-news/"
+  },
+  "0W5qBuHbbBfCzszFxrQWMc": {
+   "releaseYear": 2014,
+   "album": "Half the City"
+  },
+  "5CDrDzan4wRW3Dj4LD6meH": {
+   "releaseYear": 2018,
+   "album": "Good Thing",
+   "records": [
+    {
+     "label": "Certificado de ouro da RIAA nos Estados Unidos",
+     "sourceUrl": "https://ratedrnb.com/2024/08/leon-bridges-bad-bad-news-riaa-gold-certification/"
+    }
+   ]
+  },
+  "0afhq8XCExXpqazXczTSve": {
+   "releaseYear": 2017,
+   "album": "÷",
+   "meaningPt": "A história é inventada: só a imagem inicial da violinista de banda irlandesa veio de Niamh Dunne, do Beoga. O restante celebra um encontro fictício e a música tradicional irlandesa em formato pop.",
+   "meaningSourceUrl": "https://en.wikipedia.org/wiki/Galway_Girl_(Ed_Sheeran_song)",
+   "charts": [
+    {
+     "label": "Irish Singles Chart",
+     "peak": 1,
+     "sourceUrl": "https://en.wikipedia.org/wiki/Galway_Girl_(Ed_Sheeran_song)"
+    },
+    {
+     "label": "UK Singles Chart",
+     "peak": 2,
+     "sourceUrl": "https://en.wikipedia.org/wiki/Galway_Girl_(Ed_Sheeran_song)"
+    }
+   ]
+  },
+  "7eK1xouUNWg8zb7ivbjDNA": {
+   "releaseYear": 2025,
+   "album": "Dominguinho",
+   "awards": [
+    {
+     "label": "O álbum Dominguinho venceu o Grammy Latino de Melhor Álbum de Música de Raízes em Língua Portuguesa em 2025",
+     "sourceUrl": "https://pt.wikipedia.org/wiki/Dominguinho"
+    }
+   ]
+  },
+  "09qoYaYim7hJvPqBYoyoaT": {
+   "releaseYear": 2019,
+   "album": "Bird on the Wing"
+  },
+  "425RXHH1ByViVaSslgfg0V": {
+   "releaseYear": 2021
+  },
+  "5PVQ3UQmjuMIznW8BjpJJo": {
+   "releaseYear": 2019,
+   "album": "Beach Flower",
+   "meaningPt": "Celebração leve de um casal que se sente feito um para o outro, com a imagem dos dois canudos no mesmo milkshake como metáfora de compatibilidade. O tom é de encantamento inicial e promessa de cuidado mútuo.",
+   "meaningSourceUrl": "https://alsojoe.bandcamp.com/album/beach-flower"
+  },
+  "4xQY38vblQBBBYWSIZd9n4": {
+   "releaseYear": 2025,
+   "album": "Long Gone",
+   "meaningPt": "Nas palavras do próprio D. Green, é uma leitura soul moderna sobre deixar um amor errado para trás. A faixa transforma a dor de não ser valorizado em busca por paz, clareza e algo melhor.",
+   "meaningSourceUrl": "https://bongminesentertainment.com/d-green-long-gone-song/"
+  },
+  "7GUCp6NJlig49YnAG1LBcw": {
+   "releaseYear": 2004,
+   "album": "Careless Love",
+   "meaningPt": "Única faixa original de Careless Love, coescrita por Peyroux com Jesse Harris e Larry Klein, virou sua canção-assinatura. O recado é não esperar que o tempo mude os hábitos por você: é preciso arriscar no amor antes que a chance passe.",
+   "meaningSourceUrl": "https://concord.com/news/madeleine-peyrouxs-breakthrough-2004-album-careless-love-set-for-deluxe-reissue/",
+   "charts": [
+    {
+     "label": "US Adult Alternative Airplay (Billboard)",
+     "peak": 5,
+     "sourceUrl": "https://en.wikipedia.org/wiki/Don't_Wait_Too_Long"
+    }
+   ],
+   "screen": [
+    {
+     "title": "Monster-in-Law",
+     "kind": "filme",
+     "note": "Toca nos créditos finais do filme de 2005.",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Don't_Wait_Too_Long"
+    },
+    {
+     "title": "The Answer Man",
+     "kind": "filme",
+     "note": "Na trilha do filme de 2009 com Jeff Daniels e Lauren Graham.",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Don't_Wait_Too_Long"
+    },
+    {
+     "title": "Last Holiday",
+     "kind": "filme",
+     "note": "Na trilha do filme com Queen Latifah.",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Don't_Wait_Too_Long"
+    }
+   ]
+  },
+  "0ZPquQV2aKmDfwPjvMdvRp": {
+   "releaseYear": 2003,
+   "album": "Ventura",
+   "meaningPt": "Apesar do título trágico, Amarante explicou no documentário Além do Que Se Vê que a música é sobre a alegria de ainda ter um romance. É o encontro tardio e verdadeiro, vivido com a certeza de que não haverá outro.",
+   "meaningSourceUrl": "https://geekcity.com.br/noticias/em-video-los-hermanos-explica-a-origem-do-nome-de-ultimo-romance/",
+   "records": [
+    {
+     "label": "Álbum Ventura eleito o melhor disco brasileiro da história em votação da Rádio Eldorado/Estadão (2012)",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ventura_(Los_Hermanos_album)"
+    },
+    {
+     "label": "Ventura foi o primeiro álbum de banda brasileira a vazar ilegalmente na internet antes do lançamento oficial",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ventura_(Los_Hermanos_album)"
+    }
+   ]
+  },
+  "1HVnEyCV0CFyZ4tytujW0n": {
+   "releaseYear": 2002,
+   "album": "Live at Folsom Field, Boulder, Colorado",
+   "meaningPt": "Registro ao vivo de 11 de julho de 2001 da canção mais romântica e mais estranha da banda: Matthews contou que o narrador é um voyeur observando uma garota pela janela do quarto. A doçura da melodia convive com esse desejo obsessivo e não correspondido.",
+   "meaningSourceUrl": "https://en.wikipedia.org/wiki/Crash_into_Me",
+   "charts": [
+    {
+     "label": "US Adult Alternative Airplay (Billboard) — versão original",
+     "peak": 2,
+     "sourceUrl": "https://en.wikipedia.org/wiki/Crash_into_Me"
+    },
+    {
+     "label": "US Alternative Airplay (Billboard) — versão original",
+     "peak": 7,
+     "sourceUrl": "https://en.wikipedia.org/wiki/Crash_into_Me"
+    },
+    {
+     "label": "US Radio Songs (Billboard) — versão original",
+     "peak": 19,
+     "sourceUrl": "https://en.wikipedia.org/wiki/Crash_into_Me"
+    }
+   ],
+   "awards": [
+    {
+     "label": "Indicação ao Grammy 1998 de Best Rock Performance by a Duo or Group with Vocals (versão original)",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Crash_into_Me"
+    }
+   ],
+   "screen": [
+    {
+     "title": "Lady Bird",
+     "kind": "filme",
+     "note": "Presença marcante no filme de 2017 de Greta Gerwig.",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Crash_into_Me"
+    },
+    {
+     "title": "Parks and Recreation",
+     "kind": "série",
+     "note": "Aparece na sitcom da NBC.",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Crash_into_Me"
+    },
+    {
+     "title": "The Office",
+     "kind": "série",
+     "note": "Aparece na sitcom da NBC.",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Crash_into_Me"
+    }
+   ]
+  },
+  "2vjdRVYrR2w8Ux4UsjA5I8": {
+   "releaseYear": 2016,
+   "album": "Breakfast",
+   "meaningPt": "Clyde Lawrence escreveu a faixa aos 14 anos, em 2008, como sua tentativa de canção à la Motown, no espírito de Stevie Wonder. Ele mesmo conta que a letra de amor era genérica e sem base em experiência pessoal — e mesmo assim ela entrou inteira no álbum de estreia.",
+   "meaningSourceUrl": "https://lawrencetheband.com/demos"
+  },
+  "25Lv617AFeuq6v0eEvZlZo": {
+   "releaseYear": 2011,
+   "album": "Something Like This"
+  },
+  "4NFIAz3mPVBIoVwlAqe1jj": {
+   "releaseYear": 2015,
+   "album": "Space to Move, Pt. I"
+  },
+  "4GUbZxFTxsR2rrlItbBlcS": {
+   "releaseYear": 2018,
+   "album": "High Hopes"
+  },
+  "3bMbq1JlR7my0krfOwYrP9": {
+   "releaseYear": 2009,
+   "album": "Bare Bones",
+   "meaningPt": "Faixa de abertura de Bare Bones, com clima retrô de canção da era da Depressão. Segundo Peyroux, escrita num momento sombrio, é um lembrete de aproveitar a vida e o que se tem, trocando o lamento pela gratidão.",
+   "meaningSourceUrl": "https://en.wikipedia.org/wiki/Instead_(Madeleine_Peyroux_song)"
+  }
+ }
+}

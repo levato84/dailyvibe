@@ -124,29 +124,40 @@ async function api(path, options = {}) {
     let detail = '';
     try { detail = (await res.json())?.error?.message || ''; } catch { /* sem corpo */ }
     if (res.status === 403) {
-      throw new Error(
-        `Spotify respondeu HTTP 403${detail ? `: ${detail}` : ''}. ` +
-        'No Spotify for Developers, abra o seu app → Settings → User Management e confirme se o e-mail desta conta Spotify está cadastrado (obrigatório enquanto o app estiver em modo de desenvolvimento).'
-      );
+      throw new Error('Spotify respondeu HTTP 403 (Forbidden). Em app em development mode, confira: ' +
+        '1) o seu e-mail está em Spotify for Developers > seu app > Settings > User Management ' +
+        '(a allowlist é obrigatória, inclusive para o dono do app); ' +
+        '2) a playlist é sua ou colaborativa — desde fev/2026 a API só devolve o conteúdo ' +
+        'de playlists do próprio usuário ou colaborativas.');
     }
     throw new Error(`Spotify respondeu HTTP ${res.status}${detail ? `: ${detail}` : ''}.`);
   }
   return res.status === 204 ? null : res.json();
 }
 
+// Extrai as faixas reproduzíveis de uma página de /playlists/{id}/items.
+// Desde fev/2026 (development mode) o endpoint /tracks foi removido e o
+// campo virou items[].item; o fallback para items[].track mantém compat com
+// respostas antigas. Episódios e faixas locais ficam de fora.
+export function tracksFromItemsPage(page) {
+  const out = [];
+  for (const entry of page?.items || []) {
+    const t = entry?.item ?? entry?.track;
+    if (t && t.id && t.uri && !t.is_local && (!t.type || t.type === 'track')) out.push(t);
+  }
+  return out;
+}
+
 // Lê TODAS as faixas da playlist, paginando (playlists grandes têm centenas
-// de faixas; limit máximo da API é 50 por página em /playlists/{id}/items
-// nas versões recentes — usamos o campo `next` até acabar).
+// de faixas; usamos limit=50 e seguimos o campo `next` até acabar). Só
+// funciona para playlist do próprio usuário ou colaborativa (regra fev/2026).
 export async function fetchPlaylistTracks(playlistId) {
   const tracks = [];
-  let url = `/playlists/${encodeURIComponent(playlistId)}/items?limit=50&fields=next,items(is_local,item(id,uri,name,artists(name),album(name,images),external_urls,duration_ms,is_local))`;
+  let url = `/playlists/${encodeURIComponent(playlistId)}/items?limit=50&fields=next,items(item(id,uri,name,type,artists(name),album(name,images),external_urls,duration_ms,is_local))`;
   let guard = 0;
   while (url && guard++ < 100) {
     const page = await api(url.replace('https://api.spotify.com/v1', ''));
-    for (const entry of page.items || []) {
-      const t = entry?.item;
-      if (t && t.id && t.uri && !entry.is_local && !t.is_local) tracks.push(t);
-    }
+    tracks.push(...tracksFromItemsPage(page));
     url = page.next;
   }
   // Deduplica por id mantendo a ordem da playlist (o sorteio é sobre faixas únicas).
@@ -154,7 +165,7 @@ export async function fetchPlaylistTracks(playlistId) {
   return tracks.filter((t) => (seen.has(t.id) ? false : seen.add(t.id)));
 }
 export const fetchPlaylistMeta = (playlistId) =>
-  api(`/playlists/${encodeURIComponent(playlistId)}?fields=name,external_urls,tracks(total)`);
+  api(`/playlists/${encodeURIComponent(playlistId)}?fields=name,external_urls,items(total)`);
 
 // --- Web Playback SDK: player compacto no navegador (exige Premium) ---
 let sdkPromise = null;

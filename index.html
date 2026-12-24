@@ -13,6 +13,9 @@
 <meta name="apple-mobile-web-app-title" content="Daily Vibe">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -70,17 +73,19 @@
 
   <section class="card entry-card" aria-labelledby="entry-title">
     <div class="card-head">
-      <p class="eyebrow">Verbete do dia</p>
-      <p class="card-tag">The Dictionary of Obscure Sorrows</p>
+      <p class="eyebrow" id="entry-eyebrow">Verbete do dia</p>
+      <p class="card-tag" id="entry-tag">The Dictionary of Obscure Sorrows</p>
       <button id="save-entry" class="btn-heart" type="button" aria-pressed="false" aria-label="Salvar verbete do dia" title="Salvar verbete" hidden><span aria-hidden="true">♡</span></button>
     </div>
     <div id="entry-content">
       <h2 id="entry-title">Nenhum verbete importado ainda</h2>
       <p id="entry-text">Este dashboard não publica o texto integral do livro. Importe o seu PDF (ou um JSON/CSV/TXT seu) nas Configurações: a leitura acontece só neste navegador e os verbetes ficam guardados localmente, sem sincronizar entre aparelhos.</p>
       <p class="entry-note" id="entry-note"></p>
-      <p class="source-line">
+      <p class="source-line" id="quote-source" hidden></p>
+      <p class="source-line" id="entry-tribute">
         <a href="https://www.thedictionaryofobscuresorrows.com/tags" target="_blank" rel="noopener">Explorar verbetes no site de tributo (independente, não oficial)</a>
       </p>
+      <p class="dim quote-invite" id="entry-invite" hidden>Tem o <em>The Dictionary of Obscure Sorrows</em>? Importe o seu PDF e este cartão passa a mostrar o verbete completo do dia, só neste navegador.</p>
       <button class="btn btn-dark" type="button" data-open-settings>Importar meus verbetes</button>
     </div>
   </section>
@@ -91,8 +96,9 @@
       <p class="card-tag">Spotify</p>
     </div>
     <div id="music-content">
-      <h2 id="music-title">Spotify não conectado</h2>
-      <p id="music-text">Conecte sua conta nas Configurações (é preciso cadastrar um Client ID seu no Spotify for Developers depois da publicação). Sem conexão, nenhuma faixa é inventada aqui.</p>
+      <h2 id="music-title">Música do dia</h2>
+      <p id="music-text">Carregando a faixa do dia… Visitantes ouvem pelo player público do Spotify, sem conectar conta.</p>
+      <div class="spotify-embed" id="spotify-embed" hidden></div>
       <div class="player" id="player" hidden>
         <img id="track-cover" alt="" width="64" height="64">
         <div class="player-meta">
@@ -109,8 +115,10 @@
       <div class="music-actions">
         <button class="btn btn-dark" type="button" data-open-settings id="music-connect-btn">Configurar Spotify</button>
         <a class="btn btn-ghost" id="continue-spotify" href="https://open.spotify.com/playlist/2Jxc41vma6oYIOfopNAOWo" target="_blank" rel="noopener">Continuar no Spotify</a>
+        <button class="btn btn-ghost" type="button" id="track-context-toggle" aria-expanded="false" aria-controls="track-context" hidden>Por trás da faixa</button>
       </div>
-      <p class="music-note" id="music-note">Ao tocar pelo player, a reprodução começa na faixa do dia dentro do contexto da playlist, para seguir na sequência dela. Isso só poderá ser confirmado com a sua conta após a publicação e o cadastro da redirect URI.</p>
+      <section class="track-context" id="track-context" aria-label="Por trás da faixa" hidden></section>
+      <p class="music-note" id="music-note">Sem conectar conta, o player público do Spotify toca uma prévia da faixa — ou a faixa inteira, se você estiver logado no Spotify neste navegador. Conectando sua conta Premium nas Configurações, o player completo começa na faixa do dia e segue a sequência da playlist.</p>
     </div>
   </section>
 

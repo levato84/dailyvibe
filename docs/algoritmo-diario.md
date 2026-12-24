@@ -34,6 +34,7 @@ A string hasheada é `"<salt>|<dateKey>"`, com salts fixos por categoria:
 | Lugar | `place` |
 | Verbete | `entry` |
 | Faixa | `spotify:<playlistId>` (playlist principal: `spotify:2Jxc41vma6oYIOfopNAOWo`) |
+| Quote (só site, sem verbetes importados) | `quote` |
 
 ## 3. Regra anti-repetição (simulação determinística)
 
@@ -52,7 +53,7 @@ para dia de 2020-01-01 até dateKey:
 item do dia = lista[escolhido]
 ```
 
-Janelas por categoria: lugar **14** dias, verbete **30** dias, faixa **365**
+Janelas por categoria: lugar **14** dias, verbete **30** dias, quote **30** dias, faixa **365**
 dias (com a playlist principal de centenas de faixas, ~1 ano sem repetir).
 Se a lista tiver 1 item, ele é sempre o escolhido; lista vazia = estado vazio
 honesto, nunca item inventado.
@@ -82,9 +83,11 @@ concordarem, elas precisam usar o mesmo snapshot de lista.
 - **Site público**: nenhum texto do livro nos arquivos públicos. O verbete
   completo aparece só após o usuário importar o PDF localmente no navegador
   (IndexedDB daquele aparelho), ordenado por `term` (`localeCompare`) antes
-  do sorteio; id = termo em minúsculas. Sem importação, estado vazio honesto
-  com link rotulado para o site de tributo independente (não oficial)
-  `https://www.thedictionaryofobscuresorrows.com/tags`.
+  do sorteio; id = termo em minúsculas. Sem importação, o cartão mostra
+  **Quote of the day**: citação de domínio público de
+  `data/quotes-public.json` (380 citações verificadas, ordem do arquivo,
+  salt `quote`, janela 30), com convite discreto para importar o PDF.
+  Quote não entra nos favoritos.
 - **Space e Feed** (superfícies privadas do usuário no Muse): mostram o
   verbete **completo** a partir da coleção privada parseada.
 - Concordância entre superfícies: o sorteio do verbete só coincide se a lista
